@@ -1,0 +1,65 @@
+<AnimationFile>
+<CannedAnimations>
+</CannedAnimations>
+<Animations>
+   <Animation>
+      <Name>
+         theme_frogger_video_start
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.0
+         </Duration>
+         <StartOffsetY>
+            4096
+         </StartOffsetY>
+         <EndOffsetY>
+            0
+         </EndOffsetY>
+         <StartAngleZ>
+            -10
+         </StartAngleZ>
+         <EndAngleZ>
+            0
+         </EndAngleZ>
+         <FunctionOffsetY>
+            Linear
+         </FunctionOffsetY>
+      </AnimationStep>
+
+   </Animation>
+
+   <Animation>
+      <Name>
+         theme_frogger_artwork1_start
+      </Name>
+      <Delay>
+         0.5
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.0
+         </Duration>
+         <StartRelativeSizeX>
+            1.5
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.5
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+
+      </AnimationStep>
+
+   </Animation>
+
+</Animations>
+</AnimationFile>
+                          

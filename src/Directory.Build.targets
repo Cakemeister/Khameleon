@@ -1,0 +1,123 @@
+<Project>
+  <!--
+    macOS SDL3_ttf: use the self-contained build in artifacts/sdl3_ttf/<rid>/ instead of the one in the
+    SDL3-CS.Native.TTF package. The package's libSDL3_ttf.dylib links Homebrew's FreeType and HarfBuzz by absolute
+    path, so on a Mac without Homebrew's copies it cannot load and no text is drawn. The replacement has both built in;
+    .github/workflows/build-sdl3-ttf.yml makes it.
+
+    The package's asset items are swapped right after NuGet resolves them, so building, running and publishing all
+    pick up the replacement. A runtime without a replacement in artifacts/ keeps the package's file.
+  -->
+  <PropertyGroup>
+    <KhameleonSdlTtfRoot>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)', '..', 'artifacts', 'sdl3_ttf'))</KhameleonSdlTtfRoot>
+  </PropertyGroup>
+
+  <Target Name="KhameleonUseSelfContainedSdlTtf" AfterTargets="ResolvePackageAssets">
+    <!-- No runtime identifier: every runtime's files are copied under runtimes/<rid>/native/. -->
+    <ItemGroup>
+      <_KhameleonSdlTtfPackageItem Include="@(RuntimeTargetsCopyLocalItems)"
+                                   Condition="'%(RuntimeTargetsCopyLocalItems.Filename)%(RuntimeTargetsCopyLocalItems.Extension)' == 'libSDL3_ttf.dylib' and Exists('$(KhameleonSdlTtfRoot)%(RuntimeTargetsCopyLocalItems.RuntimeIdentifier)/libSDL3_ttf.dylib')" />
+      <RuntimeTargetsCopyLocalItems Remove="@(_KhameleonSdlTtfPackageItem)" />
+      <RuntimeTargetsCopyLocalItems Include="@(_KhameleonSdlTtfPackageItem->'$(KhameleonSdlTtfRoot)%(RuntimeIdentifier)/libSDL3_ttf.dylib')" />
+    </ItemGroup>
+
+    <!-- A runtime identifier (dotnet build/publish -r osx-arm64): only that runtime's files, next to the app. -->
+    <ItemGroup Condition="'$(RuntimeIdentifier)' != '' and Exists('$(KhameleonSdlTtfRoot)$(RuntimeIdentifier)/libSDL3_ttf.dylib')">
+      <_KhameleonSdlTtfNativeItem Include="@(NativeCopyLocalItems)"
+                                  Condition="'%(NativeCopyLocalItems.Filename)%(NativeCopyLocalItems.Extension)' == 'libSDL3_ttf.dylib'" />
+      <NativeCopyLocalItems Remove="@(_KhameleonSdlTtfNativeItem)" />
+      <NativeCopyLocalItems Include="@(_KhameleonSdlTtfNativeItem->'$(KhameleonSdlTtfRoot)$(RuntimeIdentifier)/libSDL3_ttf.dylib')" />
+    </ItemGroup>
+  </Target>
+
+  <!--
+    Release binaries in the repository. The root is the data folder (config/, skins/, ...), and the release builds
+    of the four programs are committed so a clone runs without building: Windows x64 in the root itself, Linux x64
+    in linux-x64/ and macOS Apple Silicon in osx-arm64/ (the programs find the data folder by looking upward from
+    their own folder). The Linux and macOS ones can't share the root: their programs have the same name
+    (Khameleon, no extension) and each platform's Khameleon.dll and .deps.json differ.
+
+    A Release build of a program also publishes it for each platform, so the committed binaries are refreshed by
+    the same build that changes them; commit them with the change. On Windows all three are made (the .NET SDK
+    signs the macOS executable itself, so cross-building it is fine); on Linux or macOS only linux-x64/ and
+    osx-arm64/ are, and the root's Windows binaries are left as they are.
+
+    Published framework-dependent (the .NET 10 runtime must be installed), with only what the program loads: no
+    debug symbols and no translated resource folders. FFmpeg is not copied; it loads from artifacts/ffmpeg.
+    The programs share each folder, so a library they have in common must be the same version in each (see the
+    SkiaSharp pins in Backend.csproj and Konfig.csproj).
+
+    A program opts in with <KhameleonRootProgram>true</KhameleonRootProgram>. To build Release without touching the
+    committed binaries: -p:KhameleonPublishToRoot=false. If a binary is in use (the program is running from it),
+    the publish warns and the build still succeeds.
+  -->
+  <!-- The programs are built for .NET 10 but also run on a later major version when 10 isn't installed (a Mac
+       or Linux machine may only have the newest runtime). Major prefers 10 when it is there. -->
+  <PropertyGroup Condition="'$(KhameleonRootProgram)' == 'true' and '$(RollForward)' == ''">
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <KhameleonRepositoryRoot>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)', '..'))</KhameleonRepositoryRoot>
+  </PropertyGroup>
+
+  <!-- Release binaries don't record the folder they were built in: the compiler writes the repository root as /_/
+       in the debug-symbol path each DLL carries (and in any source path compiled in), so the committed binaries
+       don't contain the builder's user folder. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <PathMap>$(KhameleonRepositoryRoot)=/_/,$(PathMap)</PathMap>
+  </PropertyGroup>
+
+  <!-- The version the binaries carry is the plain version (1.0.0), without the "+<commit>" the .NET SDK appends by
+       default: the commit it was built from need not exist in the repository the binaries are published in. -->
+  <PropertyGroup>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(KhameleonRootProgram)' == 'true'">
+    <KhameleonRootRuntime Include="win-x64" Destination="$(KhameleonRepositoryRoot)"
+                          Condition="$([MSBuild]::IsOSPlatform('Windows'))" />
+    <KhameleonRootRuntime Include="linux-x64" Destination="$(KhameleonRepositoryRoot)linux-x64/" />
+    <KhameleonRootRuntime Include="osx-arm64" Destination="$(KhameleonRepositoryRoot)osx-arm64/" />
+  </ItemGroup>
+
+  <Target Name="KhameleonPublishToRepositoryRoot"
+          AfterTargets="Build"
+          Condition="'$(KhameleonRootProgram)' == 'true' and '$(Configuration)' == 'Release' and '$(KhameleonRootPublish)' != 'true' and '$(KhameleonPublishToRoot)' != 'false'">
+    <MSBuild Projects="$(MSBuildProjectFullPath)"
+             Targets="Publish"
+             Properties="RuntimeIdentifier=%(KhameleonRootRuntime.Identity);KhameleonRootDestination=%(KhameleonRootRuntime.Destination);SelfContained=false;SatelliteResourceLanguages=en;KhameleonRootPublish=true"
+             ContinueOnError="WarnAndContinue" />
+  </Target>
+
+  <!-- The publish goes to its usual folder (bin/Release/net10.0/<rid>/publish/), then exactly the files it
+       published are copied to the platform's folder. PublishDir can't be in the repository: the SDK leaves everything
+       under the publish folder out of the build, and the sources are under the root. -->
+  <Target Name="KhameleonCopyPublishToRepositoryRoot"
+          AfterTargets="Publish"
+          Condition="'$(KhameleonRootPublish)' == 'true'">
+    <Copy SourceFiles="@(ResolvedFileToPublish->'$(PublishDir)%(RelativePath)')"
+          DestinationFiles="@(ResolvedFileToPublish->'$(KhameleonRootDestination)%(RelativePath)')"
+          SkipUnchangedFiles="true"
+          Retries="5"
+          RetryDelayMilliseconds="400"
+          ContinueOnError="WarnAndContinue" />
+  </Target>
+
+  <!-- In that publish: the referenced libraries are the ones the Release build just made (none of the publish's own
+       settings reach them, so they are not built a second time), and no debug symbols are copied, the packages'
+       native ones included. -->
+  <ItemDefinitionGroup Condition="'$(KhameleonRootPublish)' == 'true'">
+    <ProjectReference>
+      <UndefineProperties>%(ProjectReference.UndefineProperties);SatelliteResourceLanguages;KhameleonRootPublish;KhameleonRootDestination</UndefineProperties>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+
+  <Target Name="KhameleonDropSymbolsFromRootPublish"
+          AfterTargets="ComputeResolvedFilesToPublishList"
+          Condition="'$(KhameleonRootPublish)' == 'true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Extension)' == '.pdb'" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameCategory>
+  <CategoryFile>3dsmodelsonly.kat</CategoryFile>
+  <CategoryName>3DS Models Only</CategoryName>
+  <GameListFile>3dsmodelsonly.lst</GameListFile>
+  <ImageFile />
+  <FilterFile />
+  <UseClones>true</UseClones>
+  <UniqueGames>true</UniqueGames>
+  <StripDescriptions>false</StripDescriptions>
+  <AuditRoms>false</AuditRoms>
+  <UseCategoryImage>false</UseCategoryImage>
+  <ListGenerationMethod>FromMame</ListGenerationMethod>
+  <DatFile />
+  <XmlFile />
+</GameCategory>

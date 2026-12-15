@@ -1,0 +1,52 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      mamewah_preview_fast
+   </Name>
+   <Delay>
+      0.25
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         0.45
+      </Duration>
+      <StartRelativeSizeX>
+         0.1
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         0.1
+      </EndRelativeSizeX>
+      <StartRelativeSizeY>
+         0.01
+      </StartRelativeSizeY>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+      <FunctionRelSizeY>
+         Cubic
+      </FunctionRelSizeY>
+      <EasingRelSizeY>
+         InOut
+      </EasingRelSizeY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         0.45
+      </Duration>
+      <StartRelativeSizeX>
+         0.1
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <FunctionRelSizeX>
+         Cubic
+      </FunctionRelSizeX>
+      <EasingRelSizeX>
+         InOut
+      </EasingRelSizeX>
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

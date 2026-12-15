@@ -1,0 +1,76 @@
+<Shaders>
+    <Shader name="gradient" vertex_program="passthrough.vert" fragment_program="gradient">
+        <ShaderVariables>
+            <ShaderVariable name="GradientSettings" type="float4" default="1.0 0.75 0.08 1.0"/>
+            <ShaderVariable name="GradientTopLeft" type="float4" default="0.08 0.14 0.20 1.0"/>
+            <ShaderVariable name="GradientTopRight" type="float4" default="0.50 0.58 0.64 1.0"/>
+            <ShaderVariable name="GradientBottomLeft" type="float4" default="0.14 0.28 0.30 1.0"/>
+            <ShaderVariable name="GradientBottomRight" type="float4" default="0.94 0.72 0.28 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_gooch" vertex_program="passthrough.vert" fragment_program="gallery_gooch">
+        <ShaderVariables>
+            <ShaderVariable name="CoolWarm" type="float4" default="0.06 0.18 0.46 1.00"/>
+            <ShaderVariable name="Warm" type="float4" default="0.95 0.72 0.26 1.00"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_brick" vertex_program="passthrough.vert" fragment_program="gallery_brick">
+        <ShaderVariables>
+            <ShaderVariable name="BrickSettings" type="float4" default="7.0 5.0 0.085 1.0"/>
+            <ShaderVariable name="BrickColor" type="float4" default="0.78 0.23 0.13 1.0"/>
+            <ShaderVariable name="MortarColor" type="float4" default="0.78 0.76 0.68 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_stripes" vertex_program="passthrough.vert" fragment_program="gallery_stripes">
+        <ShaderVariables>
+            <ShaderVariable name="StripeSettings" type="float4" default="12.0 0.38 0.45 1.0"/>
+            <ShaderVariable name="StripeA" type="float4" default="0.05 0.70 0.80 1.0"/>
+            <ShaderVariable name="StripeB" type="float4" default="0.95 0.85 0.32 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_lava" vertex_program="passthrough.vert" fragment_program="gallery_lava">
+        <ShaderVariables>
+            <ShaderVariable name="LavaSettings" type="float4" default="2.2 4.2 0.7 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="animated_heatmap" vertex_program="passthrough.vert" fragment_program="animated_heatmap">
+        <ShaderVariables>
+            <ShaderVariable name="HeatmapMotion" type="float4" default="1.20 1.00 0.16 0.00"/>
+            <ShaderVariable name="HeatmapField" type="float4" default="0.34 1.30 3.80 0.38"/>
+            <ShaderVariable name="HeatmapOutput" type="float4" default="1.08 1.62 0.035 1.00"/>
+            <ShaderVariable name="HeatmapColdColor" type="float4" default="0.008 0.002 0.050 0.08"/>
+            <ShaderVariable name="HeatmapCoolColor" type="float4" default="0.105 0.010 0.300 0.32"/>
+            <ShaderVariable name="HeatmapWarmColor" type="float4" default="0.650 0.025 0.400 0.62"/>
+            <ShaderVariable name="HeatmapHotColor" type="float4" default="1.000 0.360 0.020 0.88"/>
+            <ShaderVariable name="HeatmapBlobs" type="float4" default="4.0 0.70 1.25 0.22"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_flames" vertex_program="passthrough.vert" fragment_program="gallery_flames">
+        <ShaderVariables>
+            <ShaderVariable name="FlameSettings" type="float4" default="18.0 1.20 1.18 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_rings" vertex_program="passthrough.vert" fragment_program="gallery_rings">
+        <ShaderVariables>
+            <ShaderVariable name="RingSettings" type="float4" default="18.0 0.22 0.40 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="showcasewheel_wood" vertex_program="passthrough.vert" fragment_program="showcasewheel_wood">
+        <ShaderVariables>
+            <ShaderVariable name="WoodSettings" type="float4" default="4.0 11.0 0.52 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_plasma" vertex_program="passthrough.vert" fragment_program="gallery_plasma"/>
+    <Shader name="gallery_lightning" vertex_program="passthrough.vert" fragment_program="gallery_lightning"/>
+    <Shader name="gallery_scanlines" vertex_program="passthrough.vert" fragment_program="gallery_scanlines">
+        <ShaderVariables>
+            <ShaderVariable name="ScanlineSettings" type="float4" default="80.0 0.18 0.10 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="gallery_checker" vertex_program="passthrough.vert" fragment_program="gallery_checker">
+        <ShaderVariables>
+            <ShaderVariable name="CheckerSettings" type="float4" default="9.0 7.0 0.18 1.0"/>
+        </ShaderVariables>
+    </Shader>
+    <Shader name="mandelbrot" vertex_program="passthrough.vert" fragment_program="mandelbrot"/>
+</Shaders>

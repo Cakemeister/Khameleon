@@ -1,0 +1,10 @@
+Shapes skin sound notes
+
+- circusloop.wav, juggletoss.wav: original sounds synthesized locally from oscillators and noise by
+  scripts/audio/make_shapes_sounds.py (run it again to regenerate them); no recorded or third-party audio.
+- circusloop.wav is an original steam-calliope waltz (C major, 168 bpm, 32 bars, AABA) written for this skin; it is
+  not "Entry of the Gladiators" or any other existing circus tune. It loops seamlessly (the last bar's pickup leads
+  back into the first) and is mixed quietly on purpose: the music player has no volume control, so its level is
+  baked into the file.
+- juggletoss.wav (next/previous game): a slide-whistle toss up an octave (C5 to C6) and a wooden catch at C6, in the
+  waltz's key.

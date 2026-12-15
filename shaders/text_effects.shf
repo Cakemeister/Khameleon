@@ -1,0 +1,3 @@
+<Shaders>
+    <Shader name="text_rainbow" vertex_program="simpleshader.vert" fragment_program="text_rainbow.frag"/>
+</Shaders>

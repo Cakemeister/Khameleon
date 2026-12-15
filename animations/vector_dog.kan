@@ -1,0 +1,65 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      vector_dog
+   </Name>
+   <Delay>
+      0.5
+   </Delay>
+   <Loop>
+      True
+   </Loop>
+   <AnimationStep>
+      <Duration>
+         4
+      </Duration>
+      <StartRelativeSizeX>
+         1.0
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         0.01
+      </EndRelativeSizeX>
+      <StartRelativeSizeY>
+         1.0
+      </StartRelativeSizeY>
+      <EndRelativeSizeY>
+         0.01
+      </EndRelativeSizeY>
+
+      <FunctionRelSizeY>
+         LINEAR
+      </FunctionRelSizeY>
+      <EasingRelSizeY>
+         InOut
+      </EasingRelSizeY>
+
+   </AnimationStep>
+
+   <AnimationStep>
+      <Duration>
+         4
+      </Duration>
+      <StartRelativeSizeX>
+         0.01
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <StartRelativeSizeY>
+         0.01
+      </StartRelativeSizeY>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+      <FunctionRelSizeX>
+         LINEAR
+      </FunctionRelSizeX>
+      <EasingRelSizeX>
+         InOut
+      </EasingRelSizeX>
+
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

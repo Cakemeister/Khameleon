@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="12.0.3" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.3" />
+    <!-- Avalonia would bring a SkiaSharp preview; pinning the release Backend uses lets Konfig and Khameleon share
+         one folder (the repository root, where the published apps live) with a single SkiaSharp. -->
+    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="3.119.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The Khameleon chameleon icon from the 2008 release (src/khameleon/khameleon.ico). -->
+    <EmbeddedResource Include="..\Assets\khameleon.ico" LogicalName="Khameleon.AppIcon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Libcore\Libcore.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifiers>win-x64;win-arm64;linux-x64;linux-arm64;osx-arm64</RuntimeIdentifiers>
+    <!-- Release builds also publish into the repository root (src/Directory.Build.targets). -->
+    <KhameleonRootProgram>true</KhameleonRootProgram>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>..\Assets\khameleon.ico</ApplicationIcon>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <!-- Release: no debug symbols. Avalonia rewrites Konfig.dll after compiling the XAML and records the symbol
+       file's full path in it, past the PathMap that keeps the other programs from recording the folder they were
+       built in (src/Directory.Build.targets). The published programs ship without symbols anyway. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+</Project>

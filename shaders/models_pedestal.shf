@@ -1,0 +1,7 @@
+<Shaders>
+    <Shader name="pedestal_wood" vertex_program="passthrough.vert" fragment_program="pedestal_wood">
+        <ShaderVariables>
+            <ShaderVariable name="WoodSettings" type="float4" default="9.0 3.0 0.9 1.0"/>
+        </ShaderVariables>
+    </Shader>
+</Shaders>

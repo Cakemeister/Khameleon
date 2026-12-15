@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<GameList>
+  <List_Filename>favorites.lst</List_Filename>
+  <Filter_Filename />
+  <KonfigParams>0</KonfigParams>
+  <Version>3</Version>
+  <Entry>
+    <m_gamename>cclimber</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>Crazy Climber</m_description>
+    <m_manufacturer>Nichibutsu</m_manufacturer>
+    <m_cloneof>cclimber</m_cloneof>
+    <m_catinfo>Climbing</m_catinfo>
+    <year>1980</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <Screen />
+    <controls>
+      <control>
+        <ControlName>doublejoy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus />
+    <SoundStatus />
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>galaxian</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>Galaxian</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof>galaxian</m_cloneof>
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1979</year>
+    <orientation>90</orientation>
+    <screentype>raster</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <Screen />
+    <controls>
+      <control>
+        <ControlName>joy2way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus />
+    <SoundStatus />
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>mk</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>Mortal Kombat</m_description>
+    <m_manufacturer>Midway</m_manufacturer>
+    <m_cloneof>mk</m_cloneof>
+    <m_catinfo>Fighter / Versus</m_catinfo>
+    <year>1992</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>399</xsize>
+    <ysize>253</ysize>
+    <Screen />
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus />
+    <SoundStatus />
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>timekill</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>Time Killers (v1.32)</m_description>
+    <m_manufacturer>Strata/Incredible Technologies</m_manufacturer>
+    <m_cloneof>timekill</m_cloneof>
+    <m_catinfo>Fighter / Versus</m_catinfo>
+    <year>1992</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>384</xsize>
+    <ysize>256</ysize>
+    <Screen>timekill</Screen>
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus />
+    <SoundStatus />
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>bosco</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>Bosconian</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof>bosco</m_cloneof>
+    <m_catinfo>Shooter / Field</m_catinfo>
+    <year>1981</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>288</xsize>
+    <ysize>224</ysize>
+    <Screen />
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>imperfect</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>10yard</m_gamename>
+    <Emulator>mame.emu</Emulator>
+    <m_description>10-Yard Fight</m_description>
+    <m_manufacturer>Irem</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo />
+    <year>1983</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <Screen />
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>0</NOSP>
+    <MNOP>0</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <RomParms />
+  </Entry>
+</GameList>

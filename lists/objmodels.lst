@@ -1,0 +1,1074 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameList>
+  <List_Filename>objmodels.lst</List_Filename>
+  <Filter_Filename></Filter_Filename>
+  <KonfigParams>0</KonfigParams>
+  <Version>3</Version>
+  <Entry>
+    <m_gamename>720</m_gamename>
+    <m_description>720 Degrees</m_description>
+    <m_manufacturer>Atari Games</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Sports / Skateboarding</m_catinfo>
+    <year>1986</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>aliens</m_gamename>
+    <m_description>Aliens</m_description>
+    <m_manufacturer>Konami</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Run and Gun</m_catinfo>
+    <year>1990</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>224</xsize>
+    <ysize>256</ysize>
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>2</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>area51</m_gamename>
+    <m_description>Area 51</m_description>
+    <m_manufacturer>Atari Games</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gun</m_catinfo>
+    <year>1996</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>arkanoid</m_gamename>
+    <m_description>Arkanoid</m_description>
+    <m_manufacturer>Taito Corporation Japan</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Breakout</m_catinfo>
+    <year>1986</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>armora</m_gamename>
+    <m_description>Armor Attack</m_description>
+    <m_manufacturer>Cinematronics</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze / Shooter Small</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>asteroid</m_gamename>
+    <m_description>Asteroids</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Field</m_catinfo>
+    <year>1979</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>bublbobl</m_gamename>
+    <m_description>Bubble Bobble</m_description>
+    <m_manufacturer>Taito Corporation</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Run Jump</m_catinfo>
+    <year>1986</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>bzone</m_gamename>
+    <m_description>Battlezone</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Tank</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype>vector</screentype>
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>ccastles</m_gamename>
+    <m_description>Crystal Castles</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze</m_catinfo>
+    <year>1983</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>cclimber</m_gamename>
+    <m_description>Crazy Climber</m_description>
+    <m_manufacturer>Nichibutsu</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Climbing</m_catinfo>
+    <year>1980</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>224</xsize>
+    <ysize>256</ysize>
+    <controls>
+      <control>
+        <ControlName>doublejoy4way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>centiped</m_gamename>
+    <m_description>Centipede</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>commando</m_gamename>
+    <m_description>Commando</m_description>
+    <m_manufacturer>Capcom</m_manufacturer>
+    <m_cloneof>commando</m_cloneof>
+    <m_catinfo>Shooter / Walking</m_catinfo>
+    <year>1985</year>
+    <orientation>270</orientation>
+    <screentype>raster</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>2</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>crossbow</m_gamename>
+    <m_description>Crossbow</m_description>
+    <m_manufacturer>Exidy</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gun</m_catinfo>
+    <year>1983</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>defender</m_gamename>
+    <m_description>Defender</m_description>
+    <m_manufacturer>Williams</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Flying</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>digdug</m_gamename>
+    <m_description>Dig Dug</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze / Digging</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>dkong</m_gamename>
+    <m_description>Donkey Kong</m_description>
+    <m_manufacturer>Nintendo of America</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Run Jump</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>frogger</m_gamename>
+    <m_description>Frogger</m_description>
+    <m_manufacturer>Konami</m_manufacturer>
+    <m_cloneof>frogger</m_cloneof>
+    <m_catinfo>Maze</m_catinfo>
+    <year>1981</year>
+    <orientation>90</orientation>
+    <screentype>raster</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <controls>
+      <control>
+        <ControlName>joy4way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>galaga</m_gamename>
+    <m_description>Galaga</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>gauntlet</m_gamename>
+    <m_description>Gauntlet</m_description>
+    <m_manufacturer>Atari Games</m_manufacturer>
+    <m_cloneof>gauntlet</m_cloneof>
+    <m_catinfo>Maze / Shooter Large</m_catinfo>
+    <year>1985</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>336</xsize>
+    <ysize>240</ysize>
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>2</ButtonCount>
+    <NOSP>4</NOSP>
+    <MNOP>4</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>gtg</m_gamename>
+    <m_description>Golden Tee Golf</m_description>
+    <m_manufacturer>Strata/Incredible Technologies</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Sports / Golf</m_catinfo>
+    <year>1990</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>4</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>invaders</m_gamename>
+    <m_description>Space Invaders</m_description>
+    <m_manufacturer>Midway / Taito</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1978</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>milliped</m_gamename>
+    <m_description>Millipede</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>mrdo</m_gamename>
+    <m_description>Mr. Do!</m_description>
+    <m_manufacturer>Universal</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze / Digging</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>mspacman</m_gamename>
+    <m_description>Ms. Pac-Man</m_description>
+    <m_manufacturer>Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>nbajam</m_gamename>
+    <m_description>NBA Jam</m_description>
+    <m_manufacturer>Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Sports / Basketball</m_catinfo>
+    <year>1993</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>4</NOSP>
+    <MNOP>4</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>omegrace</m_gamename>
+    <m_description>Omega Race</m_description>
+    <m_manufacturer>Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Field</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype>vector</screentype>
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>pacman</m_gamename>
+    <m_description>Pac-Man</m_description>
+    <m_manufacturer>[Namco] (Midway license)</m_manufacturer>
+    <m_cloneof>puckman</m_cloneof>
+    <m_catinfo>Maze</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>phoenix</m_gamename>
+    <m_description>Phoenix</m_description>
+    <m_manufacturer>Amstar / Centuri</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>pleiades</m_gamename>
+    <m_description>Pleiads</m_description>
+    <m_manufacturer>Tehkan</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>polepos</m_gamename>
+    <m_description>Pole Position</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Sports / Driving</m_catinfo>
+    <year>1982</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>288</xsize>
+    <ysize>224</ysize>
+    <controls />
+    <ButtonCount>2</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>pooyan</m_gamename>
+    <m_description>Pooyan</m_description>
+    <m_manufacturer>Konami</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>popeye</m_gamename>
+    <m_description>Popeye</m_description>
+    <m_manufacturer>Nintendo</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Run Jump</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>punchout</m_gamename>
+    <m_description>Punch-Out!!</m_description>
+    <m_manufacturer>Nintendo</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Sports / Boxing</m_catinfo>
+    <year>1984</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>qbert</m_gamename>
+    <m_description>Q*bert</m_description>
+    <m_manufacturer>Gottlieb</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Run Jump</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>redbaron</m_gamename>
+    <m_description>Red Baron</m_description>
+    <m_manufacturer>Atari</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Flying 1st Person</m_catinfo>
+    <year>1980</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>spyhunt</m_gamename>
+    <m_description>Spy Hunter</m_description>
+    <m_manufacturer>Bally Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Driving Vertical</m_catinfo>
+    <year>1983</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>1</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>startrek</m_gamename>
+    <m_description>Star Trek</m_description>
+    <m_manufacturer>Sega</m_manufacturer>
+    <m_cloneof>startrek</m_cloneof>
+    <m_catinfo>Shooter / Flying 1st Person</m_catinfo>
+    <year>1982</year>
+    <orientation>180</orientation>
+    <screentype>vector</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <controls>
+      <control>
+        <ControlName>dial</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>4</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>imperfect</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>imperfect</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>superpac</m_gamename>
+    <m_description>Super Pac-Man</m_description>
+    <m_manufacturer>Namco</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>tapper</m_gamename>
+    <m_description>Tapper</m_description>
+    <m_manufacturer>Bally Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Misc.</m_catinfo>
+    <year>1983</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>timeplt</m_gamename>
+    <m_description>Time Pilot</m_description>
+    <m_manufacturer>Konami</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Flying</m_catinfo>
+    <year>1982</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>224</xsize>
+    <ysize>256</ysize>
+    <controls>
+      <control>
+        <ControlName>joy8way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>trackfld</m_gamename>
+    <m_description>Track &amp; Field</m_description>
+    <m_manufacturer>Konami</m_manufacturer>
+    <m_cloneof>trackfld</m_cloneof>
+    <m_catinfo>Sports / Track &amp; Field</m_catinfo>
+    <year>1983</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>256</xsize>
+    <ysize>224</ysize>
+    <controls />
+    <ButtonCount>3</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>4</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>tron</m_gamename>
+    <m_description>Tron</m_description>
+    <m_manufacturer>Bally Midway</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Multiplay</m_catinfo>
+    <year>1982</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>wotw</m_gamename>
+    <m_description>War of the Worlds</m_description>
+    <m_manufacturer>Cinematronics</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Shooter / Gallery</m_catinfo>
+    <year>1981</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>xybots</m_gamename>
+    <m_description>Xybots</m_description>
+    <m_manufacturer>Atari Games</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Maze / Shooter Large</m_catinfo>
+    <year>1987</year>
+    <orientation />
+    <screentype />
+    <xsize>0</xsize>
+    <ysize>0</ysize>
+    <controls />
+    <ButtonCount>0</ButtonCount>
+    <NOSP>2</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus />
+    <ColorStatus />
+    <SoundStatus />
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+  <Entry>
+    <m_gamename>zookeep</m_gamename>
+    <m_description>Zoo Keeper</m_description>
+    <m_manufacturer>Taito Corporation</m_manufacturer>
+    <m_cloneof />
+    <m_catinfo>Platform / Run Jump</m_catinfo>
+    <year>1982</year>
+    <orientation>0</orientation>
+    <screentype>raster</screentype>
+    <xsize>224</xsize>
+    <ysize>256</ysize>
+    <controls>
+      <control>
+        <ControlName>joy4way</ControlName>
+      </control>
+    </controls>
+    <ButtonCount>1</ButtonCount>
+    <NOSP>1</NOSP>
+    <MNOP>2</MNOP>
+    <Gameplay />
+    <ControlLayout />
+    <DriverStatus>good</DriverStatus>
+    <ColorStatus>good</ColorStatus>
+    <SoundStatus>good</SoundStatus>
+    <Emulator>mame.emu</Emulator>
+    <RomParms />
+  </Entry>
+</GameList>

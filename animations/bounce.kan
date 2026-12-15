@@ -1,0 +1,68 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+     bounce
+   </Name>
+   <Delay>
+      0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         0.8
+      </Duration>
+      <StartOffsetY>
+         5000
+      </StartOffsetY>
+      <EndOffsetY>
+         0
+      </EndOffsetY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         0.4
+      </Duration>
+      <StartOffsetY>
+         0
+      </StartOffsetY>
+      <EndOffsetY>
+         1000
+      </EndOffsetY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         0.2
+      </Duration>
+      <StartOffsetY>
+         1000
+      </StartOffsetY>
+      <EndOffsetY>
+         0
+      </EndOffsetY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         0.1
+      </Duration>
+      <StartOffsetY>
+         0
+      </StartOffsetY>
+      <EndOffsetY>
+         500
+      </EndOffsetY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         0.1
+      </Duration>
+      <StartOffsetY>
+         500
+      </StartOffsetY>
+      <EndOffsetY>
+         0
+      </EndOffsetY>
+   </AnimationStep>
+
+</Animation>
+</Animations>
+</AnimationFile>

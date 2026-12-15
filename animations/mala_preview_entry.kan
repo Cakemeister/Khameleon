@@ -1,0 +1,64 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      mala_preview_entry
+   </Name>
+   <Delay>
+      0.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.05
+      </Duration>
+      <StartOffsetX>
+         1200
+      </StartOffsetX>
+      <EndOffsetX>
+         1200
+      </EndOffsetX>
+      <StartOffsetY>
+         4200
+      </StartOffsetY>
+      <EndOffsetY>
+         950
+      </EndOffsetY>
+      <FunctionOffsetY>
+         Quadratic
+      </FunctionOffsetY>
+      <EasingOffsetY>
+         Out
+      </EasingOffsetY>
+   </AnimationStep>
+   <AnimationStep>
+      <Duration>
+         1.15
+      </Duration>
+      <StartOffsetX>
+         1200
+      </StartOffsetX>
+      <EndOffsetX>
+         0
+      </EndOffsetX>
+      <StartOffsetY>
+         950
+      </StartOffsetY>
+      <EndOffsetY>
+         0
+      </EndOffsetY>
+      <FunctionOffsetX>
+         Sinusoidal
+      </FunctionOffsetX>
+      <FunctionOffsetY>
+         Quadratic
+      </FunctionOffsetY>
+      <EasingOffsetX>
+         InOut
+      </EasingOffsetX>
+      <EasingOffsetY>
+         Out
+      </EasingOffsetY>
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

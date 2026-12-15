@@ -1,0 +1,912 @@
+<?xml version="1.0"?>
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_five
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_five_to_minus_four
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_five_to_minus_six
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_four
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_four_to_minus_three
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_four_to_minus_five
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_one
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_one_to_zero
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            0.559
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            0.813
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_one_to_minus_two
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_six
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_six_to_minus_five
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_six_to_minus_seven
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_seven_to_minus_six
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_three
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_three_to_minus_two
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_three_to_minus_four
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_minus_two
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_two_to_minus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_minus_two_to_minus_three
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_five
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_five_to_plus_six
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_five_to_plus_four
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_four
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_four_to_plus_five
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_four_to_plus_three
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_one
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_one_to_zero
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            0.559
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            0.813
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_one_to_plus_two
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_six
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_six_to_plus_seven
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_seven_to_plus_six
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_six_to_plus_five
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_three
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_three_to_plus_four
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_three_to_plus_two
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+<Animation>
+   <Name>
+     animate_ultrastyle_plus_two
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_two_to_plus_three
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartOffsetX>
+            0
+         </StartOffsetX>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         ultrastyle_move_element_plus_two_to_plus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+   <Animation>
+      <Name>
+        animate_ultrastyle_zero
+      </Name>
+      <Delay>
+         0.1
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            3.0
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            0.5
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            3.0
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            0.5
+         </EndRelativeSizeY>
+      </AnimationStep>
+      <AnimationStep>
+         <Duration>
+            0.6
+         </Duration>
+         <StartRelativeSizeX>
+            0.5
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            0.5
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+      </AnimationStep>
+   
+   </Animation>
+   <Animation>
+      <Name>
+         ultrastyle_move_element_zero_to_minus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            1.778
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.230
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            10
+         </StartRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>          
+      <Name>
+         ultrastyle_move_element_zero_to_plus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            -10
+         </StartRelativeAngleZ>
+         <StartRelativeSizeX>
+            1.778
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.230
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+
+      </AnimationStep>
+   
+   </Animation>
+
+<Animation>
+   <Name>
+      ultrastyle_cuboid
+   </Name>
+   <Delay>
+      0.1
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.75
+      </Duration>
+      <StartRelativeSizeX>
+         0.01
+      </StartRelativeSizeX>
+      <StartRelativeSizeY>
+         0.01
+      </StartRelativeSizeY>
+      <StartRelativeSizeZ>
+         0.01
+      </StartRelativeSizeZ>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+      <EndRelativeSizeZ>
+         1.0
+      </EndRelativeSizeZ>
+      <StartAngleY>
+         -2160
+      </StartAngleY>
+      <EndAngleY>
+         0
+      </EndAngleY>
+      <FunctionRelSizeX>
+         Back
+      </FunctionRelSizeX>
+      <FunctionRelSizeY>
+         Back
+      </FunctionRelSizeY>
+      <FunctionRelSizeZ>
+         Back
+      </FunctionRelSizeZ>
+      <EasingRelSizeX>
+         Out
+      </EasingRelSizeX>
+      <EasingRelSizeY>
+         Out
+      </EasingRelSizeY>
+      <EasingRelSizeZ>
+         Out
+      </EasingRelSizeZ>
+
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>
+

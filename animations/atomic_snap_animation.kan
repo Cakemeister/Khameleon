@@ -1,0 +1,41 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      animate_atomic_snap
+   </Name>
+   <Delay>
+      2.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.5
+      </Duration>
+      <StartOffsetX>
+         2048
+      </StartOffsetX>
+      <EndOffsetX>
+         0
+      </EndOffsetX>
+      <StartOffsetY>
+         7168
+      </StartOffsetY>
+      <EndOffsetY>
+         0
+      </EndOffsetY>
+      <FunctionOffsetX>
+         Quartic
+      </FunctionOffsetX>
+      <FunctionOffsetY>
+         Quadratic
+      </FunctionOffsetY>
+      <EasingOffsetX>
+         In
+      </EasingOffsetX>
+      <EasingOffsetY>
+         InOut
+      </EasingOffsetY>
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

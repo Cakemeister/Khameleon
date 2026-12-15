@@ -1,0 +1,51 @@
+<AnimationFile>
+<CannedAnimations>
+   <CannedAnimation name="theme_timekill_artwork2_start" delay=".5" duration="0.5" type="grow" start="none"/>
+</CannedAnimations>
+<Animations>
+   <Animation>
+      <Name>
+         theme_timekill_video_start
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.0
+         </Duration>
+         <StartOffsetX>
+            -4096
+         </StartOffsetX>
+         <StartAngleZ>
+            -10
+         </StartAngleZ>
+         <FunctionOffsetX>
+            Linear
+         </FunctionOffsetX>
+      </AnimationStep>
+
+   </Animation>
+
+   <Animation>
+      <Name>
+         theme_timekill_artwork1_start
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            5
+         </Duration>
+         <StartAngleZ>
+             -720
+         </StartAngleZ>
+      </AnimationStep>
+
+   </Animation>
+
+
+</Animations>
+</AnimationFile>
+                          

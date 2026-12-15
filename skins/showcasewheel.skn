@@ -1,0 +1,757 @@
+<?xml version="1.0"?>
+<Skin_Definition>
+    <Version>2</Version>
+    <IsNativeSkin>False</IsNativeSkin>
+    <AnimationFiles>
+        <AnimationFile>showcasewheel.kan</AnimationFile>
+    </AnimationFiles>
+    <ShaderFiles>
+        <ShaderFile>shader_gallery.shf</ShaderFile>
+    </ShaderFiles>
+    <SoundMapFile>showcasewheel.smp</SoundMapFile>
+    <ScreenList>
+        <Screen>
+            <EmulatorFile></EmulatorFile>
+            <GameCategoryFile></GameCategoryFile>
+            <Name>Main</Name>
+            <ListItemType>GameList</ListItemType>
+            <GameDescriptionImageType>MarqueeThenAlternate</GameDescriptionImageType>
+            <Background>
+                <Visible>True</Visible>
+                <DelayWhenScrolling>False</DelayWhenScrolling>
+                <Type>Text</Type>
+                <Subtype>Static</Subtype>
+                <ListOffset>0</ListOffset>
+                <Name>BACKGROUND COLOR</Name>
+                <Position x="0" y="0" z="0"/>
+                <Size x="8192" y="8192" z="0"/>
+                <BackgroundColor r="18" g="18" b="24"/>
+                <Text></Text>
+            </Background>
+            <UIObjects>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Stage Backdrop</Name>
+                    <Center x="4096" y="4096" z="5"/>
+                    <Size x="8192" y="8192" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="21" g="18" b="31"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Left Orange Stage Stripe</Name>
+                    <Center x="515" y="4096" z="10"/>
+                    <Size x="1030" y="8192" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="219" g="54" b="33"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Left Amber Stage Stripe</Name>
+                    <Center x="1240" y="4096" z="11"/>
+                    <Size x="640" y="8192" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="251" g="180" b="45"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Studio Floor Gold Band</Name>
+                    <Center x="4096" y="7790" z="14"/>
+                    <Size x="8192" y="330" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="181" b="48"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Studio Floor Red Band</Name>
+                    <Center x="4096" y="7990" z="15"/>
+                    <Size x="8192" y="260" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="198" g="40" b="35"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Showcase Marquee Gold Frame</Name>
+                    <Center x="1650" y="860" z="120"/>
+                    <Size x="2700" y="1050" z="0" r="120"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="188" b="54"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Showcase Marquee Red Face</Name>
+                    <Center x="1650" y="860" z="130"/>
+                    <Size x="2460" y="820" z="0" r="94"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="180" g="34" b="38"/>
+                    <Shader>gradient</Shader>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Showcase Marquee Top Text</Name>
+                    <Center x="1650" y="690" z="180"/>
+                    <Size x="2260" y="320" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="246" b="190"/>
+                    <Text>SHOWCASE</Text>
+                    <FontName>fonts\slicker.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>300</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>8</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Showcase Marquee Bottom Text</Name>
+                    <Center x="1650" y="1020" z="180"/>
+                    <Size x="2260" y="300" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="220" b="88"/>
+                    <Text>SHOWDOWN!</Text>
+                    <FontName>fonts\slicker.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>272</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>8</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Come On Down Ribbon</Name>
+                    <Center x="1650" y="1840" z="220"/>
+                    <Size x="2700" y="520" z="0" r="70"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="21" g="103" b="126" a="245"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_top_104"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Come On Down Text</Name>
+                    <Center x="1650" y="1840" z="230"/>
+                    <Size x="2520" y="360" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="233" b="122"/>
+                    <Text>COME ON DOWN!</Text>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>335</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>5</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_top_104"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb One</Name>
+                    <Center x="460" y="860" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.0"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb Two</Name>
+                    <Center x="820" y="350" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.18"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb Three</Name>
+                    <Center x="1370" y="350" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.36"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb Four</Name>
+                    <Center x="1930" y="350" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.54"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb Five</Name>
+                    <Center x="2480" y="350" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.72"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Marquee Bulb Six</Name>
+                    <Center x="2840" y="860" z="210"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="229" b="116"/>
+                    <CannedAnimations><CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.90"/></CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Gameplay Preview Gold Frame</Name>
+                    <Center x="1650" y="3930" z="220"/>
+                    <Size x="2700" y="2860" z="0" r="110"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="245" g="188" b="58"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_028"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Gameplay Preview Dark Bezel</Name>
+                    <Center x="1650" y="3930" z="230"/>
+                    <Size x="2460" y="2620" z="0" r="86"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="10" g="27" b="36"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_031"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>True</DelayWhenScrolling>
+                    <Type>Movie</Type>
+                    <Subtype>Gameplay</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Gameplay Preview</Name>
+                    <Center x="1650" y="3990" z="250"/>
+                    <Size x="2260" y="2240" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Loop>True</Loop>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_034"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Gameplay Preview Label</Name>
+                    <Center x="1650" y="2810" z="270"/>
+                    <Size x="2140" y="230" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="224" b="108"/>
+                    <Text>FEATURED GAME</Text>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>205</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>4</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_030"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Cabinet Display Gold Frame</Name>
+                    <Center x="6980" y="2280" z="11800"/>
+                    <Size x="1360" y="2550" z="0" r="90"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="245" g="188" b="58"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_072"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Cabinet Display Dark Bezel</Name>
+                    <Center x="6980" y="2280" z="11820"/>
+                    <Size x="1160" y="2350" z="0" r="68"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="10" g="27" b="36"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_075"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>True</DelayWhenScrolling>
+                    <Type>Image</Type>
+                    <Subtype>Cabinet</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Game Cabinet</Name>
+                    <Center x="6980" y="2280" z="11840"/>
+                    <Size x="1040" y="2110" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_078"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Cabinet Display Label</Name>
+                    <Center x="6980" y="860" z="11860"/>
+                    <Size x="1080" y="190" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="224" b="108"/>
+                    <Text>CABINET</Text>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>150</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>4</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_076"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Flyer Display Gold Frame</Name>
+                    <Center x="6980" y="6080" z="11800"/>
+                    <Size x="1360" y="2250" z="0" r="90"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="245" g="188" b="58"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_094"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Flyer Display Dark Bezel</Name>
+                    <Center x="6980" y="6080" z="11820"/>
+                    <Size x="1160" y="2050" z="0" r="68"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="10" g="27" b="36"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_097"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>True</DelayWhenScrolling>
+                    <Type>Image</Type>
+                    <Subtype>Flyer</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Game Flyer</Name>
+                    <Center x="6980" y="6080" z="11840"/>
+                    <Size x="1040" y="1810" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_100"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <Name>Flyer Display Label</Name>
+                    <Center x="6980" y="4810" z="11860"/>
+                    <Size x="1080" y="190" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="224" b="108"/>
+                    <Text>FLYER</Text>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>170</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>4</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_right_098"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Teal Side Glow</Name>
+                    <Center x="2860" y="4096" z="12"/>
+                    <Size x="1200" y="8192" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="30" g="132" b="132" a="185"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Drop Shadow</Name>
+                    <Center x="7060" y="4136" z="80"/>
+                    <Size x="2850" y="7580" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Opacity>0.58</Opacity>
+                    <Color r="0" g="0" b="0"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Outer Rim</Name>
+                    <Center x="6900" y="4096" z="100"/>
+                    <Size x="3000" y="7440" z="0"/>
+                    <Rotation x="0" y="10" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="238" g="190" b="66"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Black Tire</Name>
+                    <Center x="6900" y="4096" z="120"/>
+                    <Size x="2670" y="6980" z="0"/>
+                    <Rotation x="0" y="10" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="12" g="13" b="16"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Painted Face</Name>
+                    <Center x="6900" y="4096" z="140"/>
+                    <Size x="2320" y="6460" z="0"/>
+                    <Rotation x="0" y="10" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="89" g="29" b="61"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Inner Dark Face</Name>
+                    <Center x="6900" y="4096" z="150"/>
+                    <Size x="1880" y="5520" z="0"/>
+                    <Rotation x="0" y="10" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="18" g="25" b="31"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Image</Type>
+                    <Subtype>Static</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Showcase Wheel Body</Name>
+                    <Center x="6880" y="4096" z="210"/>
+                    <Size x="3000" y="7350" z="0"/>
+                    <Rotation x="0" y="10" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <FixedFileName>images\showcasewheel\wheel_face.svg</FixedFileName>
+                    <EventAnimations>
+                        <EventAnimation action="NEXT_GAME" animation="showcasewheel_face_roll_next"/>
+                        <EventAnimation action="PREV_GAME" animation="showcasewheel_face_roll_prev"/>
+                    </EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cylinder</Subtype>
+                    <Name>Showcase Wheel Solid Rim</Name>
+                    <Center x="8100" y="4096" z="1700"/>
+                    <Size x="7350" y="4200" z="16000"/>
+                    <Rotation x="0" y="10" z="90"/>
+                    <RotationCenter x="8100" y="4096" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="79" g="58" b="20" a="246"/>
+                    <EventAnimations>
+                        <EventAnimation action="NEXT_GAME" animation="showcasewheel_cylinder_roll_next"/>
+                        <EventAnimation action="PREV_GAME" animation="showcasewheel_cylinder_roll_prev"/>
+                    </EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cylinder</Subtype>
+                    <Name>Wood Cylinder Wheel Diagnostics</Name>
+                    <Center x="4480" y="4096" z="4096"/>
+                    <Size x="2300" y="5600" z="3150"/>
+                    <Rotation x="0" y="30" z="0"/>
+                    <RotationCenter x="4480" y="4096" z="4096"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="132" g="78" b="31" a="255"/>
+                    <CylinderCapSegments>36</CylinderCapSegments>
+                    <CylinderCapSegmentAngle>10</CylinderCapSegmentAngle>
+                    <CylinderRotationStep>10</CylinderRotationStep>
+                    <CylinderCapSegmentColor r="214" g="148" b="66" a="220"/>
+                    <CylinderCapAlternateSegmentColor r="84" g="42" b="14" a="220"/>
+                    <EventAnimations>
+                        <EventAnimation action="NEXT_GAME" animation="showcasewheel_wood_roll_next"/>
+                        <EventAnimation action="PREV_GAME" animation="showcasewheel_wood_roll_prev"/>
+                    </EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>GameList</Type>
+                    <ListOffset>0</ListOffset>
+                    <Name>Showcase Wheel Marquee List</Name>
+                    <Title></Title>
+                    <Center x="4480" y="4096" z="8192"/>
+                    <Size x="2048" y="5600" z="0"/>
+                    <Rotation x="0" y="30" z="0"/>
+                    <RotationCenter x="4480" y="4096" z="4096"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <VisibleItemCount>15</VisibleItemCount>
+                    <TopCount>7</TopCount>
+                    <BottomCount>7</BottomCount>
+                    <FontSize>220</FontSize>
+                    <CenterFontSize>220</CenterFontSize>
+                    <TopFontSize>220</TopFontSize>
+                    <BottomFontSize>220</BottomFontSize>
+                    <VerticalOrientation>True</VerticalOrientation>
+                    <Animated>True</Animated>
+                    <UseImage>True</UseImage>
+                    <Alignment>Center</Alignment>
+                    <WrapAround>True</WrapAround>
+                    <FollowCylinderCurvature>True</FollowCylinderCurvature>
+                    <CylinderSurfaceInset>0</CylinderSurfaceInset>
+                    <CylinderDepthDiameter>3150</CylinderDepthDiameter>
+                    <TopSpacing x="0" y="500" z="0"/>
+                    <CenterSpacing x="0" y="500" z="0"/>
+                    <BottomSpacing x="0" y="500" z="0"/>
+                    <TopAngleSpacing x="10" y="0" z="0"/>
+                    <CenterAngleSpacing x="10" y="0" z="0"/>
+                    <BottomAngleSpacing x="10" y="0" z="0"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Hub Outer</Name>
+                    <Center x="7340" y="4096" z="2440"/>
+                    <Size x="700" y="700" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="249" g="216" b="91"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Wheel Hub Cap</Name>
+                    <Center x="7340" y="4096" z="2460"/>
+                    <Size x="390" y="390" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="33" g="42" b="45"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Image</Type>
+                    <Subtype>Static</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Entry Pointer</Name>
+                    <Center x="5080" y="4096" z="12000"/>
+                    <Size x="1120" y="560" z="0"/>
+                    <Rotation x="0" y="0" z="180"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <FixedFileName>images\showcasewheel\pointer.svg</FixedFileName>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Selected Game Scoreboard Gold Frame</Name>
+                    <Center x="1560" y="6520" z="2700"/>
+                    <Size x="2840" y="1370" z="0" r="120"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="245" g="188" b="58" a="255"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_038"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Selected Game Plaque</Name>
+                    <Center x="1560" y="6520" z="2750"/>
+                    <Size x="2600" y="1130" z="0" r="90"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="17" g="50" b="65" a="248"/>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_041"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Static</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Game Scoreboard Header</Name>
+                    <Center x="1560" y="6140" z="2800"/>
+                    <Size x="2360" y="230" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <Color r="255" g="220" b="88"/>
+                    <Text>NOW PLAYING</Text>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>210</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>4</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_044"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>GameDescription</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Game Description</Name>
+                    <Center x="1560" y="6500" z="2820"/>
+                    <Size x="2360" y="430" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Color r="255" g="246" b="190"/>
+                    <FontName>fonts\slicker.ttf</FontName>
+                    <Bold>False</Bold>
+                    <FontSize>242</FontSize>
+                    <Italic>False</Italic>
+                    <UnderLine>False</UnderLine>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>4</ShadowDepth>
+                    <ShadowDirection>3</ShadowDirection>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_047"/></EventAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Template</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Selected Game Year and Manufacturer</Name>
+                    <Center x="1560" y="6860" z="2820"/>
+                    <Size x="2360" y="250" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Color r="96" g="221" b="224"/>
+                    <Template>__G_YEAR__, __G_MANUFACTURER__</Template>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>False</Bold>
+                    <FontSize>155</FontSize>
+                    <Italic>False</Italic>
+                    <UnderLine>False</UnderLine>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>False</HasShadow>
+                    <UseImage>False</UseImage>
+                    <EventAnimations><EventAnimation action="START_FRONTEND" animation="showcasewheel_entry_left_050"/></EventAnimations>
+                </Element>
+            </UIObjects>
+        </Screen>
+    </ScreenList>
+</Skin_Definition>

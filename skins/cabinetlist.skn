@@ -1,0 +1,192 @@
+<?xml version="1.0"?>
+<Skin_Definition>
+    <Emulators>
+        <Emulator>mame.emu</Emulator>
+    </Emulators>
+    <GameCategories>
+        <GameCategory>allgames.kat</GameCategory>
+        <GameCategory>demogames.kat</GameCategory>
+    </GameCategories>
+    <Version>2</Version>
+    <IsNativeSkin>False</IsNativeSkin>
+    <StartingSkinLevel>GameList</StartingSkinLevel>
+    <ScreenList>
+        <Screen>
+            <EmulatorFile></EmulatorFile>
+            <GameCategoryFile></GameCategoryFile>
+            <Name>Main</Name>
+            <ListItemType>GameList</ListItemType>
+            <Background>
+                <Visible>True</Visible>
+                <DelayWhenScrolling>False</DelayWhenScrolling>
+                <Type>Shape</Type>
+                <Subtype>Rectangle</Subtype>
+                <ListOffset>0</ListOffset>
+                <Name>Cabinet List Background</Name>
+                <Position x="0" y="0" z="0"/>
+                <Size x="8192" y="8192" z="0"/>
+                <BlendMode>SourceAlpha</BlendMode>
+                <AspectRatioConstraint>None</AspectRatioConstraint>
+                <TextureType>Color</TextureType>
+                <Color r="13" g="18" b="22" a="255"/>
+            </Background>
+            <UIObjects>
+                <Element><Visible>True</Visible><DelayWhenScrolling>False</DelayWhenScrolling><Type>Shape</Type><Subtype>Rectangle</Subtype><ListOffset>0</ListOffset><Name>Warm Side Band</Name><Center x="1220" y="4096" z="60"/><Size x="2440" y="8192" z="0"/><BlendMode>SourceAlpha</BlendMode><AspectRatioConstraint>None</AspectRatioConstraint><TextureType>Color</TextureType><Color r="46" g="35" b="48" a="220"/></Element>
+                <Element><Visible>True</Visible><DelayWhenScrolling>False</DelayWhenScrolling><Type>Shape</Type><Subtype>Rectangle</Subtype><ListOffset>0</ListOffset><Name>Cool Main Band</Name><Center x="5300" y="4096" z="70"/><Size x="5800" y="8192" z="0"/><BlendMode>SourceAlpha</BlendMode><AspectRatioConstraint>None</AspectRatioConstraint><TextureType>Color</TextureType><Color r="18" g="34" b="40" a="210"/></Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Game List</Type>
+                    <ListOffset>0</ListOffset>
+                    <Name>Cabinet Image List</Name>
+                    <Center x="2530" y="4180" z="900"/>
+                    <Size x="2700" y="6400" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <IsSelectObject>True</IsSelectObject>
+                    <VisibleItemCount>3</VisibleItemCount>
+                    <TopCount>1</TopCount>
+                    <BottomCount>1</BottomCount>
+                    <VerticalOrientation>True</VerticalOrientation>
+                    <Animated>True</Animated>
+                    <TriggeredAnimationDurationMs>460</TriggeredAnimationDurationMs>
+                    <UseImage>True</UseImage>
+                    <TextureSubtype>Cabinet</TextureSubtype>
+                    <WrapAround>True</WrapAround>
+                    <ShowTextWhenImageMissing>False</ShowTextWhenImageMissing>
+                    <TopSpacing x="0" y="2250" z="360"/>
+                    <CenterSpacing x="0" y="2250" z="360"/>
+                    <BottomSpacing x="0" y="2250" z="360"/>
+                    <Color r="170" g="190" b="196" a="220"/>
+                    <CenterColor r="255" g="245" b="180" a="255"/>
+                    <TopColor r="150" g="170" b="176" a="190"/>
+                    <BottomColor r="150" g="170" b="176" a="190"/>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <FontSize>230</FontSize>
+                    <Alignment>Center</Alignment>
+                    <CenterSizeMultiplier>1.25</CenterSizeMultiplier>
+                    <CenterBold>True</CenterBold>
+                    <CenterHasShadow>True</CenterHasShadow>
+                    <CenterShadowDepth>5</CenterShadowDepth>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Game List</Type>
+                    <ListOffset>0</ListOffset>
+                    <Name>Cabinet Text List</Name>
+                    <Center x="5620" y="4180" z="760"/>
+                    <Size x="3000" y="6400" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <IsSelectObject>False</IsSelectObject>
+                    <VisibleItemCount>3</VisibleItemCount>
+                    <TopCount>1</TopCount>
+                    <BottomCount>1</BottomCount>
+                    <VerticalOrientation>True</VerticalOrientation>
+                    <Animated>True</Animated>
+                    <TriggeredAnimationDurationMs>460</TriggeredAnimationDurationMs>
+                    <UseImage>False</UseImage>
+                    <WrapAround>True</WrapAround>
+                    <TopSpacing x="0" y="2250" z="260"/>
+                    <CenterSpacing x="0" y="2250" z="260"/>
+                    <BottomSpacing x="0" y="2250" z="260"/>
+                    <Color r="158" g="184" b="190" a="230"/>
+                    <CenterColor r="255" g="242" b="160" a="255"/>
+                    <TopColor r="126" g="150" b="158" a="220"/>
+                    <BottomColor r="126" g="150" b="158" a="220"/>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <FontSize>330</FontSize>
+                    <CenterFontSize>430</CenterFontSize>
+                    <Alignment>Left</Alignment>
+                    <CenterSizeMultiplier>1.0</CenterSizeMultiplier>
+                    <CenterBold>True</CenterBold>
+                    <CenterHasShadow>True</CenterHasShadow>
+                    <CenterShadowDepth>7</CenterShadowDepth>
+                    <TopHasShadow>True</TopHasShadow>
+                    <TopShadowDepth>4</TopShadowDepth>
+                    <BottomHasShadow>True</BottomHasShadow>
+                    <BottomShadowDepth>4</BottomShadowDepth>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Template</Subtype>
+                    <ListOffset>0</ListOffset>
+                    <Name>Year Manufacturer</Name>
+                    <Center x="5870" y="4560" z="820"/>
+                    <Size x="3500" y="300" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Color r="134" g="202" b="207" a="230"/>
+                    <Template>__G_YEAR__, __G_MANUFACTURER__</Template>
+                    <FontName>fonts\Teko-wght.ttf</FontName>
+                    <Bold>True</Bold>
+                    <FontSize>175</FontSize>
+                    <Alignment>Left</Alignment>
+                    <HasShadow>True</HasShadow>
+                    <ShadowDepth>5</ShadowDepth>
+                    <UseImage>False</UseImage>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <ListOffset>0</ListOffset>
+                    <Name>Left Spark Fountain</Name>
+                    <Center x="620" y="7600" z="1250"/>
+                    <Size x="110" y="110" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Rectangle</ParticleSubtype>
+                    <TextureType>Color</TextureType>
+                    <TextureSubtype>Static</TextureSubtype>
+                    <Lifetime>2.35</Lifetime>
+                    <Color r="255" g="196" b="76" a="235"/>
+                    <ColorVariance r="0" g="70" b="120" a="70"/>
+                    <SizeVariance>1.7</SizeVariance>
+                    <Speed x="420" y="-5600" z="0"/>
+                    <SpeedVariance x="820" y="1250" z="0"/>
+                    <PositionVariance x="130" y="30" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="760"/>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>220</ParticleCount>
+                    <EmissionRate>70</EmissionRate>
+                    <Gravity x="0" y="650" z="0"/>
+                    <Opacity>0.9</Opacity>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <ListOffset>0</ListOffset>
+                    <Name>Right Spark Fountain</Name>
+                    <Center x="7560" y="7600" z="1250"/>
+                    <Size x="110" y="110" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Rectangle</ParticleSubtype>
+                    <TextureType>Color</TextureType>
+                    <TextureSubtype>Static</TextureSubtype>
+                    <Lifetime>2.35</Lifetime>
+                    <Color r="255" g="196" b="76" a="235"/>
+                    <ColorVariance r="0" g="70" b="120" a="70"/>
+                    <SizeVariance>1.7</SizeVariance>
+                    <Speed x="-420" y="-5600" z="0"/>
+                    <SpeedVariance x="820" y="1250" z="0"/>
+                    <PositionVariance x="130" y="30" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="760"/>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>220</ParticleCount>
+                    <EmissionRate>70</EmissionRate>
+                    <Gravity x="0" y="650" z="0"/>
+                    <Opacity>0.9</Opacity>
+                </Element>
+                <Element><Visible>True</Visible><DelayWhenScrolling>False</DelayWhenScrolling><Type>Text</Type><Subtype>Template</Subtype><ListOffset>0</ListOffset><Name>Game Count Footer</Name><Center x="5870" y="7800" z="1050"/><Size x="3500" y="220" z="0"/><BlendMode>SourceAlpha</BlendMode><Color r="134" g="202" b="207" a="230"/><Template>__G_GAMEINDEX__ / __G_GAMECOUNT__</Template><FontName>fonts\Teko-wght.ttf</FontName><Bold>True</Bold><FontSize>180</FontSize><Alignment>Left</Alignment><HasShadow>False</HasShadow><UseImage>False</UseImage></Element>
+            </UIObjects>
+        </Screen>
+    </ScreenList>
+</Skin_Definition>

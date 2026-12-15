@@ -1,0 +1,36 @@
+-- Applied by ListGen on top of a category's own filter when the category has
+-- "Include Only Fully Working Arcade Games" checked in Konfig (-working_arcade_only).
+-- The catver_category tests only work when "Use catver.ini" is also checked (-use_catver).
+select * from gamedata
+   where
+      -- Arcade machines only. MAME also emulates BIOSes, devices, pinball/reels, computers,
+      -- consoles, handhelds, calculators, synthesizers and more; the XML flags catch the obvious
+      -- ones and data/catver.ini's category catches the rest. A game missing from catver.ini is kept.
+      is_bios='0'
+      and is_device='0'
+      and is_mechanical='0'
+      and runnable='1'
+      and has_softwarelist='0'
+      and catver_category not like 'System%'
+      and catver_category not like 'Computer%'
+      and catver_category not like 'Game Console%'
+      and catver_category not like 'Handheld%'
+      and catver_category not like 'Calculator%'
+      and catver_category not like 'Telephone%'
+      and catver_category not like 'Printer%'
+      and catver_category not like 'Utilities%'
+      and catver_category not like 'Watch%'
+      and catver_category not like 'Tablet%'
+      and catver_category not like 'Board Game%'
+      and catver_category not like 'Music /%'
+      and catver_category not like 'Player%'
+      and catver_category not like 'Electromechanical%'
+      and catver_category not like 'Slot Machine%'
+      -- Working, complete, with sound: status is good or imperfect (not preliminary), nothing is
+      -- missing from the emulated machine, and its sound is emulated and the real machine had sound.
+      and status <> 'preliminary'
+      and incomplete='0'
+      and sound <> 'preliminary'
+      and sound <> 'none'
+      and no_sound_hardware='0'
+;

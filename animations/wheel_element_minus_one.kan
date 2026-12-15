@@ -1,0 +1,81 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+     animate_wheel_minus_one
+   </Name>
+   <Delay>
+      1.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         90
+      </StartRelativeAngleZ>
+      <EndRelativeAngleZ>
+         0
+      </EndRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         wheel_move_element_minus_one_to_zero
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            1.0
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.788
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.0
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.230
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         wheel_move_element_minus_one_to_minus_two
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            -10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+</Animations>
+</AnimationFile>

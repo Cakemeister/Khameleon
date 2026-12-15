@@ -1,0 +1,6 @@
+SDL3_ttf for osx-arm64, built by .github/workflows/build-sdl3-ttf.yml
+SDL_ttf: https://github.com/libsdl-org/SDL_ttf release-3.2.2 a1ce3670aec736ecbf0936c43f2f0cc53aa61e5b
+FreeType (built in): 9973564cfa63763a3e4ac67c09147899539b1e07
+HarfBuzz (built in): 564bf9818a18709776856533829c0c04950773d6
+Linked against SDL release-3.4.2 683181b47cfabd293e3ea409f838915b8297a4fd; loads the app's SDL3 at run time.
+CMake options: -DSDLTTF_VENDORED=ON -DSDLTTF_HARFBUZZ=ON -DSDLTTF_PLUTOSVG=OFF, macOS 11.0+

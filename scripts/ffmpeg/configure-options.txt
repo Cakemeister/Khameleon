@@ -1,0 +1,24 @@
+# FFmpeg configure options shared by build-ffmpeg.ps1 (Windows) and build-ffmpeg.sh (Linux/macOS).
+# One option per line; blank lines and lines starting with '#' are ignored. Values must not contain spaces.
+# Only what Khameleon's movie previews decode is enabled; everything is LGPL (no --enable-gpl).
+# Covers every extension MovieFrameSourceFactory routes to FFmpeg: .avi .mp4 .m4v .mpg .mpeg .mov .wmv .mkv .flv
+# (mpeg = MPEG-PS demuxer for .mpg/.mpeg, asf = .wmv) plus animated .gif.
+--disable-everything
+--disable-programs
+--disable-doc
+--disable-debug
+--disable-avdevice
+--disable-avfilter
+--disable-swresample
+--enable-shared
+--disable-static
+--enable-avcodec
+--enable-avformat
+--enable-avutil
+--enable-swscale
+--enable-protocol=file
+--enable-demuxer=avi,mov,matroska,flv,gif,image_gif_pipe,mpegps,mpegvideo,asf
+--enable-parser=aac,h263,h264,hevc,mjpeg,mpeg4video,mpegaudio,mpegvideo,vc1,vp3,vp8,vp9,gif
+--enable-decoder=aac,cinepak,flv,gif,h263,h264,hevc,mjpeg,mpeg1video,mpeg2video,mpeg4,msmpeg4v1,msmpeg4v2,msmpeg4v3,rawvideo,vc1,wmv1,wmv2,wmv3,vp3,vp5,vp6,vp6a,vp6f,vp7,vp8,vp9
+--extra-version=khameleon
+--pkg-config=false

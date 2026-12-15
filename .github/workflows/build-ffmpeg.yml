@@ -1,0 +1,80 @@
+# Builds the Linux and macOS FFmpeg libraries that are committed under artifacts/ffmpeg/<rid>/install, from the
+# pinned upstream source and options in scripts/ffmpeg (the same ones the committed Windows DLLs use).
+#
+# Run it by hand (Actions > Build FFmpeg > Run workflow, or: gh workflow run build-ffmpeg.yml) after changing
+# scripts/ffmpeg/source.env or configure-options.txt. Each runtime's libraries come back as an artifact named
+# ffmpeg-<rid>; unpack each into artifacts/ffmpeg/<rid>/install/ and commit them.
+#
+# Linux is built on the oldest supported Ubuntu runner so the libraries need no newer glibc than that;
+# linux-arm64 is cross-compiled there. macOS is built on an Apple Silicon runner for macOS 11+.
+name: Build FFmpeg
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - rid: linux-x64
+            os: ubuntu-22.04
+          - rid: linux-arm64
+            os: ubuntu-22.04
+          - rid: osx-arm64
+            os: macos-latest
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install build tools (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential nasm curl
+          if [ "${{ matrix.rid }}" = "linux-arm64" ]; then
+            sudo apt-get install -y gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu
+          fi
+
+      - name: Install build tools (macOS)
+        if: runner.os == 'macOS'
+        run: brew install nasm
+
+      - name: Build
+        run: bash scripts/ffmpeg/build-ffmpeg.sh --target=${{ matrix.rid }}
+
+      - name: Describe the libraries
+        shell: bash
+        run: |
+          cd "artifacts/ffmpeg/${{ matrix.rid }}/install/lib"
+          ls -l
+          if [ "${{ runner.os }}" = "Linux" ]; then
+            for f in *.so.*; do
+              echo "== $f"
+              file "$f"
+              readelf -d "$f" | grep -E "NEEDED|SONAME|RUNPATH|RPATH" || true
+              echo "newest glibc symbol: $(objdump -T "$f" | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)"
+            done
+          else
+            for f in *.dylib; do
+              echo "== $f"
+              file "$f"
+              otool -L "$f"
+              otool -l "$f" | grep -A4 LC_BUILD_VERSION | grep -E "minos|platform" || true
+            done
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffmpeg-${{ matrix.rid }}
+          if-no-files-found: error
+          path: |
+            artifacts/ffmpeg/${{ matrix.rid }}/install/lib/*.so.*
+            artifacts/ffmpeg/${{ matrix.rid }}/install/lib/*.dylib
+            artifacts/ffmpeg/${{ matrix.rid }}/install/LICENSE.LGPLv2.1.txt
+            artifacts/ffmpeg/${{ matrix.rid }}/install/FFMPEG_SOURCE.txt

@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.csproj" />
+    <ProjectReference Include="..\Libffmpeg\Libffmpeg.csproj" />
+    <ProjectReference Include="..\Libsdl3\Libsdl3.csproj" />
+    <ProjectReference Include="..\Libsdlmixer\Libsdlmixer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The same SkiaSharp as Konfig (which pins it over Avalonia's preview), so the published apps can share one
+         folder: the repository root. -->
+    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+    <!-- SkiaSharp brings Windows/macOS natives itself; Linux's libSkiaSharp.so must be referenced explicitly. -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="3.119.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The Khameleon chameleon icon from the 2008 release (src/khameleon/khameleon.ico). -->
+    <EmbeddedResource Include="..\Assets\khameleon.ico" LogicalName="Khameleon.AppIcon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Composition\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
+

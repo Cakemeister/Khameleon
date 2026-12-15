@@ -1,0 +1,10 @@
+Khameleon skin asset notes
+
+- arena.png: AI-generated original background created for this project. Prompt avoided franchise logos, symbols, and copyrighted arenas.
+- arena_combat.png: local composite of arena.png with original combat-stage lighting, floor marks, cracks, chains, and flame accents.
+- fighter_chroma.png / fighter.png: AI-generated original masked chameleon-ninja fighter created for this project. Prompt avoided copying Khameleon from Mortal Kombat, exact costumes, logos, and franchise symbols.
+- energy_slash.svg / panel_frame.svg: original vector accents created for this project.
+- fight_overlay.png: original locally generated "FIGHT!" overlay using the OFL-licensed Teko font; no Mortal Kombat logo or official art.
+- sounds/khameleon/fight.wav: original locally synthesized announcer-style launch cue using FFmpeg flite, generated tones, and generated noise; no official Mortal Kombat audio.
+- Teko-wght.ttf / Teko-OFL.txt: Teko from Google Fonts, licensed under the SIL Open Font License.
+  Source: https://github.com/google/fonts/tree/main/ofl/teko

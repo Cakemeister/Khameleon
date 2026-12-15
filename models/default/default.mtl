@@ -1,0 +1,44 @@
+# Khameleon's default cabinet model, shown for games without a model of their own.
+# Based on Bobby Tribble's 3D cabinet model of War of the Worlds (Cinematronics, 1981); see THIRD-PARTY-NOTICES.md.
+# Materials for default.obj
+# The frontend replaces __G_SNAP__ / __G_MARQUEE__ with the selected game's images;
+# a surface's Kd is the colour shown when the game has no such image.
+
+newmtl surface_snap
+Kd 0.5 0.5 0.5
+d 1
+illum 1
+map_Kd __G_SNAP__
+
+newmtl surface_marquee
+Kd 0.5 0.5 0.5
+d 1
+illum 1
+map_Kd __G_MARQUEE__
+
+newmtl solid_bezel
+Kd 1 1 1
+d 1
+illum 1
+map_Kd bezel.png
+
+newmtl solid_coin_door
+Kd 1 1 1
+d 1
+illum 1
+map_Kd coin_door.png
+
+newmtl solid_side_panels
+Kd 0.5 0.5 0.5
+d 1
+illum 1
+
+newmtl solid_buttons
+Kd 0.86 0.86 0.86
+d 1
+illum 1
+
+newmtl solid_cabinet
+Kd 0.03 0.03 0.03
+d 1
+illum 1

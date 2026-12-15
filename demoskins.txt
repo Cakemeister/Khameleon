@@ -1,0 +1,15 @@
+# One skin filename per line. Entries can be plain names or paths under skins/.
+khameleon.skn
+shapes.skn
+showcasewheel.skn
+vectorimages.skn
+basic.skn
+basic_tablet_top.skn
+basic_tablet_left.skn
+models.skn
+grid.skn
+mame32.skn
+shaders.skn
+cabinetlist.skn
+particlesystems.skn
+multilinetext.skn

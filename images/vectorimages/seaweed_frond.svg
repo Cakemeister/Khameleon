@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="620" viewBox="0 0 220 620">
+  <defs>
+    <linearGradient id="bladeA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#123923"/>
+      <stop offset="0.48" stop-color="#2a7a52"/>
+      <stop offset="1" stop-color="#8bd7a4"/>
+    </linearGradient>
+    <linearGradient id="bladeB" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0d2f25"/>
+      <stop offset="0.52" stop-color="#1f6a5a"/>
+      <stop offset="1" stop-color="#72ccd3"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-10%" width="160%" height="120%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft)">
+    <path d="M103 618 C74 486, 92 352, 128 222 C151 138, 138 58, 117 10 C167 78, 176 166, 151 258 C113 397, 122 506, 143 618 Z" fill="url(#bladeA)" opacity="0.92"/>
+    <path d="M86 618 C42 500, 48 382, 86 250 C112 160, 96 84, 58 34 C124 96, 131 188, 103 292 C71 412, 85 520, 116 618 Z" fill="url(#bladeB)" opacity="0.84"/>
+    <path d="M124 618 C145 492, 140 386, 113 280 C91 192, 106 102, 162 46 C138 144, 148 212, 176 300 C216 426, 196 534, 156 618 Z" fill="url(#bladeA)" opacity="0.78"/>
+    <path d="M67 618 C20 526, 14 426, 44 306 C62 232, 50 156, 18 96 C74 160, 88 230, 70 318 C46 436, 66 530, 100 618 Z" fill="url(#bladeB)" opacity="0.74"/>
+    <path d="M148 618 C196 526, 204 428, 176 322 C154 238, 166 158, 208 94 C156 168, 148 238, 168 324 C194 436, 176 532, 122 618 Z" fill="url(#bladeB)" opacity="0.68"/>
+  </g>
+  <ellipse cx="110" cy="612" rx="78" ry="18" fill="#08282e" opacity="0.72"/>
+</svg>

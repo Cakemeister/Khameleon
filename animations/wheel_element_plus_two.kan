@@ -1,0 +1,73 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+     animate_wheel_plus_two
+   </Name>
+   <Delay>
+      1.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.8
+      </Duration>
+      <StartRelativeAngleZ>
+         -90
+      </StartRelativeAngleZ>
+      <EndRelativeAngleZ>
+         0
+      </EndRelativeAngleZ>
+   </AnimationStep>
+
+</Animation>
+
+   <Animation>
+      <Name>
+         wheel_move_element_plus_two_to_plus_three
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartOffsetX>
+            0
+         </StartOffsetX>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>
+      <Name>
+         wheel_move_element_plus_two_to_plus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            -10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+
+</Animations>
+</AnimationFile>

@@ -1,0 +1,35 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      mala_animate_text
+   </Name>
+   <Delay>
+      1.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.75
+      </Duration>
+      <StartRelativeSizeX>
+         3.0
+      </StartRelativeSizeX>
+      <StartRelativeSizeY>
+         3.0
+      </StartRelativeSizeY>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+      <StartAngleY>
+         0
+      </StartAngleY>
+      <EndAngleY>
+         0
+      </EndAngleY>
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

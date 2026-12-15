@@ -1,0 +1,67 @@
+<AnimationFile>
+<CannedAnimations>
+   <CannedAnimation name="theme_ccastles_artwork2_start" delay="0" duration="0.5" type="ease" start="top"/>
+   <CannedAnimation name="theme_ccastles_artwork3_start" delay="0.5" duration="1.0" type="grow x" start="none"/>
+</CannedAnimations>
+<Animations>
+   <Animation>
+      <Name>
+         theme_ccastles_video_start
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            2.0
+         </Duration>
+         <StartOffsetY>
+            4096
+         </StartOffsetY>
+         <EndOffsetY>
+            0
+         </EndOffsetY>
+         <StartAngleZ>
+            10
+         </StartAngleZ>
+         <EndAngleZ>
+            0
+         </EndAngleZ>
+         <FunctionOffsetY>
+            Linear
+         </FunctionOffsetY>
+      </AnimationStep>
+
+   </Animation>
+
+   <Animation>
+      <Name>
+         theme_ccastles_artwork1_start
+      </Name>
+      <Delay>
+         0.5
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.0
+         </Duration>
+         <StartRelativeSizeX>
+            1.5
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.5
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+
+      </AnimationStep>
+
+   </Animation>
+
+</Animations>
+</AnimationFile>
+                          

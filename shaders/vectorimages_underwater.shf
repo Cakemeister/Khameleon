@@ -1,0 +1,3 @@
+<Shaders>
+    <Shader name="vectorimages_underwater" vertex_program="simpleshader.vert" fragment_program="vectorimages_underwater.frag"/>
+</Shaders>

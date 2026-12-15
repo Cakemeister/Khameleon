@@ -1,0 +1,110 @@
+# Builds the macOS SDL3_ttf libraries committed under artifacts/sdl3_ttf/<rid>/, which replace the ones from the
+# SDL3-CS.Native.TTF package at build time (src/Directory.Build.targets).
+#
+# Why: the package's macOS libSDL3_ttf.dylib links Homebrew's FreeType and HarfBuzz by absolute path
+# (/opt/homebrew/opt/... or /usr/local/opt/...), because its build passed -DSDL3TTF_VENDORED=ON where SDL_ttf's
+# option is SDLTTF_VENDORED. On a Mac without those Homebrew packages SDL3_ttf cannot load, and Khameleon draws no
+# text. This build sets SDLTTF_VENDORED=ON, so FreeType and HarfBuzz are compiled into the library, and fails if the
+# result depends on anything but the system and SDL3 itself.
+#
+# Run it by hand (Actions > Build SDL3_ttf > Run workflow, or: gh workflow run build-sdl3-ttf.yml). Each runtime comes
+# back as an artifact named sdl3_ttf-<rid>; unpack each into artifacts/sdl3_ttf/<rid>/ and commit it.
+name: Build SDL3_ttf
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # SDL is built only to compile and link against; the app loads the SDL3 from SDL3-CS.Native (3.4.2).
+  SDL_TAG: release-3.4.2
+  # Every TTF function Khameleon calls exists in this release.
+  SDL_TTF_TAG: release-3.2.2
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # On the Intel pool: the Apple Silicon (macos-latest) pool kept failing to start jobs ("not acquired"),
+          # and Apple's compiler builds arm64 on either machine. Intel Macs are not supported.
+          - rid: osx-arm64
+            arch: arm64
+            os: macos-15-intel
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - name: Get the sources
+        run: |
+          git clone --depth 1 --branch "$SDL_TAG" https://github.com/libsdl-org/SDL.git SDL
+          git clone --depth 1 --branch "$SDL_TTF_TAG" --recurse-submodules --shallow-submodules https://github.com/libsdl-org/SDL_ttf.git SDL_ttf
+
+      - name: Build SDL
+        run: |
+          cmake -S SDL -B build/SDL \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_OSX_ARCHITECTURES=${{ matrix.arch }} \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 \
+            -DCMAKE_INSTALL_PREFIX="$PWD/prefix" \
+            -DSDL_SHARED=ON -DSDL_STATIC=OFF -DSDL_TEST_LIBRARY=OFF -DSDL_TESTS=OFF -DSDL_EXAMPLES=OFF
+          cmake --build build/SDL --config Release --parallel
+          cmake --install build/SDL --config Release
+
+      - name: Build SDL3_ttf with FreeType and HarfBuzz built in
+        run: |
+          cmake -S SDL_ttf -B build/SDL_ttf \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_OSX_ARCHITECTURES=${{ matrix.arch }} \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 \
+            -DCMAKE_INSTALL_PREFIX="$PWD/prefix" \
+            -DCMAKE_PREFIX_PATH="$PWD/prefix" \
+            -DBUILD_SHARED_LIBS=ON \
+            -DSDLTTF_VENDORED=ON \
+            -DSDLTTF_HARFBUZZ=ON \
+            -DSDLTTF_PLUTOSVG=OFF \
+            -DSDLTTF_SAMPLES=OFF \
+            -DSDLTTF_STRICT=ON
+          cmake --build build/SDL_ttf --config Release --parallel
+          cmake --install build/SDL_ttf --config Release
+
+      - name: Collect the library, licences and source notice
+        run: |
+          out="out/${{ matrix.rid }}"
+          mkdir -p "$out"
+          # One real file under the name the package uses (runtimes/<rid>/native/libSDL3_ttf.dylib).
+          cp -L prefix/lib/libSDL3_ttf.dylib "$out/libSDL3_ttf.dylib"
+          cp SDL_ttf/LICENSE.txt "$out/LICENSE.SDL_ttf.txt"
+          cp SDL_ttf/external/freetype/LICENSE.TXT "$out/LICENSE.FreeType.txt"
+          cp SDL_ttf/external/freetype/docs/FTL.TXT "$out/LICENSE.FreeType-FTL.txt"
+          cp SDL_ttf/external/harfbuzz/COPYING "$out/LICENSE.HarfBuzz.txt"
+          {
+            echo "SDL3_ttf for ${{ matrix.rid }}, built by .github/workflows/build-sdl3-ttf.yml"
+            echo "SDL_ttf: https://github.com/libsdl-org/SDL_ttf $SDL_TTF_TAG $(git -C SDL_ttf rev-parse HEAD)"
+            echo "FreeType (built in): $(git -C SDL_ttf/external/freetype rev-parse HEAD)"
+            echo "HarfBuzz (built in): $(git -C SDL_ttf/external/harfbuzz rev-parse HEAD)"
+            echo "Linked against SDL $SDL_TAG $(git -C SDL rev-parse HEAD); loads the app's SDL3 at run time."
+            echo "CMake options: -DSDLTTF_VENDORED=ON -DSDLTTF_HARFBUZZ=ON -DSDLTTF_PLUTOSVG=OFF, macOS 11.0+"
+          } > "$out/SDL3_TTF_SOURCE.txt"
+          ls -l "$out"
+
+      - name: Check it needs nothing outside macOS and SDL3
+        run: |
+          f="out/${{ matrix.rid }}/libSDL3_ttf.dylib"
+          file "$f"
+          otool -L "$f"
+          otool -l "$f" | grep -A4 LC_BUILD_VERSION | grep -E "minos|platform" || true
+          unexpected=$(otool -L "$f" | tail -n +2 | awk '{print $1}' \
+            | grep -vE '^(/usr/lib/|/System/Library/|@rpath/libSDL3\.0\.dylib$|@rpath/libSDL3_ttf\.0\.dylib$)' || true)
+          if [ -n "$unexpected" ]; then
+            echo "::error::libSDL3_ttf.dylib depends on libraries a plain Mac does not have: $unexpected"
+            exit 1
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sdl3_ttf-${{ matrix.rid }}
+          if-no-files-found: error
+          path: out/${{ matrix.rid }}/

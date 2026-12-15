@@ -1,0 +1,9 @@
+<AnimationFile>
+   <CannedAnimations>
+      <CannedAnimation name="atomic_logo_startup" delay="2.0" duration="2.4" type="elastic" start="left"/>
+   </CannedAnimations>
+
+<Animations>
+
+</Animations>
+</AnimationFile>

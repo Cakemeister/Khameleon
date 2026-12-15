@@ -1,0 +1,60 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      ultrastyle_cuboid
+   </Name>
+   <Delay>
+      2.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.75
+      </Duration>
+      <StartRelativeSizeX>
+         0.01
+      </StartRelativeSizeX>
+      <StartRelativeSizeY>
+         0.01
+      </StartRelativeSizeY>
+      <StartRelativeSizeZ>
+         0.01
+      </StartRelativeSizeZ>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+      <EndRelativeSizeZ>
+         1.0
+      </EndRelativeSizeZ>
+      <StartAngleY>
+         -2160
+      </StartAngleY>
+      <EndAngleY>
+         0
+      </EndAngleY>
+      <FunctionRelSizeX>
+         Back
+      </FunctionRelSizeX>
+      <FunctionRelSizeY>
+         Back
+      </FunctionRelSizeY>
+      <FunctionRelSizeZ>
+         Back
+      </FunctionRelSizeZ>
+      <EasingRelSizeX>
+         Out
+      </EasingRelSizeX>
+      <EasingRelSizeY>
+         Out
+      </EasingRelSizeY>
+      <EasingRelSizeZ>
+         Out
+      </EasingRelSizeZ>
+
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

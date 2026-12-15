@@ -1,0 +1,46 @@
+<AnimationFile>
+<Animations>
+
+<Animation>
+   <Name>
+      dissolve_out
+   </Name>
+   <Delay>
+      0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         2.5
+      </Duration>
+      <StartRelativeOpacity>
+         1.0
+      </StartRelativeOpacity>
+      <EndRelativeOpacity>
+         0.0
+      </EndRelativeOpacity>
+   </AnimationStep>
+</Animation>
+
+<Animation>
+   <Name>
+      dissolve_in
+   </Name>
+   <Delay>
+      0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         4.0
+      </Duration>
+      <StartRelativeOpacity>
+         0.0
+      </StartRelativeOpacity>
+      <EndRelativeOpacity>
+         1.0
+      </EndRelativeOpacity>
+   </AnimationStep>
+</Animation>
+
+
+</Animations>
+</AnimationFile>

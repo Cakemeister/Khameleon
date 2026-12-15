@@ -1,0 +1,17 @@
+# Read by bash/sh: must stay LF on every platform, even when checked out on Windows.
+*.sh text eol=lf
+scripts/ffmpeg/makedef_from_file text eol=lf
+scripts/ffmpeg/source.env text eol=lf
+
+# C# sources are CR/LF on every platform (project coding standard).
+*.cs text eol=crlf
+
+# Prebuilt FFmpeg binaries.
+*.dll binary
+*.lib binary
+*.so.* binary
+*.dylib binary
+
+# Prebuilt Linux and macOS programs (Khameleon, KHDemo, ...: no extension) and their libraries.
+/linux-x64/** binary
+/osx-arm64/** binary

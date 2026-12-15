@@ -1,0 +1,3 @@
+<Shaders>
+    <Shader name="khameleon_lightning" vertex_program="simpleshader.vert" fragment_program="khameleon_lightning.frag"/>
+</Shaders>

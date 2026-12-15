@@ -1,0 +1,352 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/osx-arm64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/osx-arm64": {
+      "KHDemo/1.0.0": {
+        "dependencies": {
+          "Backend": "1.0.0",
+          "Common": "1.0.0",
+          "Libcore": "1.0.0",
+          "Libffmpeg": "1.0.0",
+          "Libsdl3": "1.0.0",
+          "Libsdlmixer": "1.0.0",
+          "ListGen": "1.0.0",
+          "System.CommandLine": "2.0.6"
+        },
+        "runtime": {
+          "KHDemo.dll": {}
+        }
+      },
+      "FFmpeg.AutoGen/8.0.0.1": {
+        "runtime": {
+          "lib/netstandard2.1/FFmpeg.AutoGen.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.0.1",
+            "localPath": "FFmpeg.AutoGen.dll"
+          }
+        }
+      },
+      "SDL3-CS/3.4.2": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0",
+            "localPath": "SDL3-CS.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native/3.4.2": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0",
+            "localPath": "SDL3-CS.Native.dll"
+          }
+        },
+        "native": {
+          "runtimes/osx-arm64/native/libSDL3.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSDL3.dylib"
+          }
+        }
+      },
+      "SDL3-CS.Native.Image/3.5.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Image.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0",
+            "localPath": "SDL3-CS.Native.Image.dll"
+          }
+        },
+        "native": {
+          "runtimes/osx-arm64/native/libSDL3_image.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSDL3_image.dylib"
+          }
+        }
+      },
+      "SDL3-CS.Native.Mixer/3.2.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Mixer.dll": {
+            "assemblyVersion": "3.2.0.0",
+            "fileVersion": "3.2.0.0",
+            "localPath": "SDL3-CS.Native.Mixer.dll"
+          }
+        },
+        "native": {
+          "runtimes/osx-arm64/native/libSDL3_mixer.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSDL3_mixer.dylib"
+          }
+        }
+      },
+      "SDL3-CS.Native.Shadercross/3.0.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Shadercross.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0",
+            "localPath": "SDL3-CS.Native.Shadercross.dll"
+          }
+        },
+        "native": {
+          "runtimes/osx-arm64/native/libSDL3_shadercross.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSDL3_shadercross.dylib"
+          },
+          "runtimes/osx-arm64/native/libspirv-cross-c-shared.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libspirv-cross-c-shared.dylib"
+          }
+        }
+      },
+      "SDL3-CS.Native.TTF/3.3.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.TTF.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.3.0.0",
+            "localPath": "SDL3-CS.Native.TTF.dll"
+          }
+        },
+        "native": {
+          "runtimes/osx-arm64/native/libSDL3_ttf.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSDL3_ttf.dylib"
+          }
+        }
+      },
+      "SkiaSharp/3.119.4": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.macOS": "3.119.4"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "3.119.0.0",
+            "fileVersion": "3.119.4.0",
+            "localPath": "SkiaSharp.dll"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/3.119.4": {
+        "native": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.dylib"
+          }
+        }
+      },
+      "System.CommandLine/2.0.6": {
+        "runtime": {
+          "lib/net8.0/System.CommandLine.dll": {
+            "assemblyVersion": "2.0.6.0",
+            "fileVersion": "2.0.626.17701",
+            "localPath": "System.CommandLine.dll"
+          }
+        }
+      },
+      "Backend/1.0.0": {
+        "dependencies": {
+          "Common": "1.0.0",
+          "Libffmpeg": "1.0.0",
+          "Libsdl3": "1.0.0",
+          "Libsdlmixer": "1.0.0",
+          "SkiaSharp": "3.119.4"
+        },
+        "runtime": {
+          "Backend.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Common/1.0.0": {
+        "dependencies": {
+          "Libcore": "1.0.0",
+          "System.CommandLine": "2.0.6"
+        },
+        "runtime": {
+          "Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libcore/1.0.0": {
+        "runtime": {
+          "Libcore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libffmpeg/1.0.0": {
+        "dependencies": {
+          "Common": "1.0.0",
+          "FFmpeg.AutoGen": "8.0.0.1",
+          "Libsdlmixer": "1.0.0"
+        },
+        "runtime": {
+          "Libffmpeg.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libsdl3/1.0.0": {
+        "dependencies": {
+          "SDL3-CS": "3.4.2",
+          "SDL3-CS.Native": "3.4.2",
+          "SDL3-CS.Native.Image": "3.5.0",
+          "SDL3-CS.Native.Mixer": "3.2.0",
+          "SDL3-CS.Native.Shadercross": "3.0.0",
+          "SDL3-CS.Native.TTF": "3.3.0"
+        },
+        "runtime": {
+          "Libsdl3.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libsdlmixer/1.0.0": {
+        "dependencies": {
+          "Libsdl3": "1.0.0"
+        },
+        "runtime": {
+          "Libsdlmixer.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ListGen/1.0.0": {
+        "dependencies": {
+          "Libcore": "1.0.0",
+          "System.CommandLine": "2.0.6"
+        },
+        "runtime": {
+          "ListGen.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KHDemo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FFmpeg.AutoGen/8.0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GrkNQjYwjOI56yh3cKhOP4yGm74gBXY2qU0blBEBfQtIho9SD6KemnVvh/loouop8wGnPHOrpL/WB3htgT2jkg==",
+      "path": "ffmpeg.autogen/8.0.0.1",
+      "hashPath": "ffmpeg.autogen.8.0.0.1.nupkg.sha512"
+    },
+    "SDL3-CS/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-n6TAJACALo/JOVjItB5Sve981U6AmH3vodepQRKP8mH3RL1eHNGTxbVq/RliJFu60uyJB4/pfI+/M255cUuyGQ==",
+      "path": "sdl3-cs/3.4.2",
+      "hashPath": "sdl3-cs.3.4.2.nupkg.sha512"
+    },
+    "SDL3-CS.Native/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Auef0/QUXRNqJYK45/8DNwTNPyxaG4R1s0zjjvyU3lKRi9hj+E6ygQ0Iw9Fj9Qw1eystK6puhtSkLhkJUH/V3w==",
+      "path": "sdl3-cs.native/3.4.2",
+      "hashPath": "sdl3-cs.native.3.4.2.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Image/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ruLbeVe+SCLH2t/e5nD/G0Aiux8Z46L0pEMsI/DKRh7xnPQFSdgDzf6tUTeBncfaM7EcAypD2Z3csqY0Y4iCvQ==",
+      "path": "sdl3-cs.native.image/3.5.0",
+      "hashPath": "sdl3-cs.native.image.3.5.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Mixer/3.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ki+Qc8Sm3sPi6YuUt3Y+Jm+nKO7Dc588tVKa7KtOjpenvDWlBUlRYuFGtx/OMR2IzuTekvNsddThq16rlxMvTg==",
+      "path": "sdl3-cs.native.mixer/3.2.0",
+      "hashPath": "sdl3-cs.native.mixer.3.2.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Shadercross/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bdyTCeTwqehQZgW+rYajDdOCuzGtsrIC0UjoPV5jTdVt2setfZbPKu0cGbk2CGZhQhIgnSbZp5nl4w+QBXdHMQ==",
+      "path": "sdl3-cs.native.shadercross/3.0.0",
+      "hashPath": "sdl3-cs.native.shadercross.3.0.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.TTF/3.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O0PobOS31FEQEmcDOxCxOr/6vImxx+q/xgOcZl6ItNzYJ0BbmdR4KhSzjDM74ucR6JmXCDXo0U3vIRSyNzdm9Q==",
+      "path": "sdl3-cs.native.ttf/3.3.0",
+      "hashPath": "sdl3-cs.native.ttf.3.3.0.nupkg.sha512"
+    },
+    "SkiaSharp/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-53NOSUZ1Us+91Sm0uCkIivh/k7jOowRErZT2sIWwPFN9mLUvdxnE6rS4sWo4255+Rd2MWUSF+j0NMZHD6Cke+Q==",
+      "path": "skiasharp/3.119.4",
+      "hashPath": "skiasharp.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fgBOWEqbY012x7gMfJU4ezgz6dfhJb30Z6YdW35h85Zoe39+a8YNbAAwL29ihPfWoppg5AjvyKNzD1oCvlqWwA==",
+      "path": "skiasharp.nativeassets.macos/3.119.4",
+      "hashPath": "skiasharp.nativeassets.macos.3.119.4.nupkg.sha512"
+    },
+    "System.CommandLine/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-10CL/VxB7N5FXP5mJD5aROrfyT7g3VIk0GH9DaSR3/QlD0q+GzRD+3+HnicYI1f391IZZ41vC5t+i62NjvEbDg==",
+      "path": "system.commandline/2.0.6",
+      "hashPath": "system.commandline.2.0.6.nupkg.sha512"
+    },
+    "Backend/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libcore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libffmpeg/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libsdl3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libsdlmixer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ListGen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

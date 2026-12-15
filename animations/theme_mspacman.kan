@@ -1,0 +1,38 @@
+<AnimationFile>
+<CannedAnimations>
+   <CannedAnimation name="theme_mspacman_artwork1_start" delay="1.0" duration="0.5" type="grow y" start="left"/>
+   <CannedAnimation name="theme_mspacman_artwork3_start" delay="0.0" duration="3.0" type="ease" start="left"/>
+</CannedAnimations>
+<Animations>
+   <Animation>
+      <Name>
+         theme_mspacman_video_start
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.0
+         </Duration>
+         <StartOffsetY>
+            4096
+         </StartOffsetY>
+         <EndOffsetY>
+            0
+         </EndOffsetY>
+         <StartAngleZ>
+            -10
+         </StartAngleZ>
+         <EndAngleZ>
+            0
+         </EndAngleZ>
+         <FunctionOffsetY>
+            Linear
+         </FunctionOffsetY>
+      </AnimationStep>
+
+   </Animation>
+</Animations>
+</AnimationFile>
+                          

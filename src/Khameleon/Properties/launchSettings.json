@@ -1,0 +1,8 @@
+﻿{
+  "profiles": {
+    "Khameleon": {
+      "commandName": "Project",
+      "workingDirectory": "$(ProjectDir)..\\.."
+    }
+  }
+}

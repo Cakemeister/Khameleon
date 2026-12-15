@@ -1,0 +1,9 @@
+Vector reef skin sound notes
+
+- ocean.wav, bubbleblip.wav: original sounds synthesized locally from oscillators and noise by
+  scripts/audio/make_vectorimages_sounds.py (run it again to regenerate them); no recorded or third-party audio.
+- ocean.wav (background loop, 48 s, seamless): the deep underwater roar of the open sea rising and falling with the
+  swell, surge washing past, distant surf breaking overhead, a few bubble plumes and a far-off whale call, all
+  through a long underwater echo. Mixed quietly on purpose: the music player has no volume control, so its level
+  is baked into the file.
+- bubbleblip.wav (next/previous game): a rising bubble "bloop" and a smaller bubble after it.

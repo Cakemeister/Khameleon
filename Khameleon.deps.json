@@ -1,0 +1,421 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "Khameleon/1.0.0": {
+        "dependencies": {
+          "Backend": "1.0.0",
+          "Common": "1.0.0",
+          "Libcore": "1.0.0",
+          "Libffmpeg": "1.0.0",
+          "Libsdl3": "1.0.0",
+          "Libsdlmixer": "1.0.0"
+        },
+        "runtime": {
+          "Khameleon.dll": {}
+        }
+      },
+      "FFmpeg.AutoGen/8.0.0.1": {
+        "runtime": {
+          "lib/netstandard2.1/FFmpeg.AutoGen.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.0.1",
+            "localPath": "FFmpeg.AutoGen.dll"
+          }
+        }
+      },
+      "SDL3-CS/3.4.2": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0",
+            "localPath": "SDL3-CS.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native/3.4.2": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0",
+            "localPath": "SDL3-CS.Native.dll"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/SDL3.dll": {
+            "fileVersion": "3.5.0.0",
+            "localPath": "SDL3.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native.Image/3.5.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Image.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0",
+            "localPath": "SDL3-CS.Native.Image.dll"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/SDL3_image.dll": {
+            "fileVersion": "3.5.0.0",
+            "localPath": "SDL3_image.dll"
+          },
+          "runtimes/win-x64/native/aom.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "aom.dll"
+          },
+          "runtimes/win-x64/native/aom_version.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "aom_version.dll"
+          },
+          "runtimes/win-x64/native/dav1d.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "dav1d.dll"
+          },
+          "runtimes/win-x64/native/libavif-16.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libavif-16.dll"
+          },
+          "runtimes/win-x64/native/libpng16-16.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libpng16-16.dll"
+          },
+          "runtimes/win-x64/native/libwebp.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libwebp.dll"
+          },
+          "runtimes/win-x64/native/libwebpdemux.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libwebpdemux.dll"
+          },
+          "runtimes/win-x64/native/libwebpmux.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libwebpmux.dll"
+          },
+          "runtimes/win-x64/native/tiff.dll": {
+            "fileVersion": "4.7.1.0",
+            "localPath": "tiff.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native.Mixer/3.2.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Mixer.dll": {
+            "assemblyVersion": "3.2.0.0",
+            "fileVersion": "3.2.0.0",
+            "localPath": "SDL3-CS.Native.Mixer.dll"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/FLAC-8.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "FLAC-8.dll"
+          },
+          "runtimes/win-x64/native/SDL3_mixer.dll": {
+            "fileVersion": "3.3.0.0",
+            "localPath": "SDL3_mixer.dll"
+          },
+          "runtimes/win-x64/native/gme.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "gme.dll"
+          },
+          "runtimes/win-x64/native/libxmp.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libxmp.dll"
+          },
+          "runtimes/win-x64/native/mpg123-0.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "mpg123-0.dll"
+          },
+          "runtimes/win-x64/native/ogg-0.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "ogg-0.dll"
+          },
+          "runtimes/win-x64/native/opus-0.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "opus-0.dll"
+          },
+          "runtimes/win-x64/native/opusfile-0.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "opusfile-0.dll"
+          },
+          "runtimes/win-x64/native/vorbis-0.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "vorbis-0.dll"
+          },
+          "runtimes/win-x64/native/vorbisfile-3.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "vorbisfile-3.dll"
+          },
+          "runtimes/win-x64/native/wavpackdll.dll": {
+            "fileVersion": "5.9.0.0",
+            "localPath": "wavpackdll.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native.Shadercross/3.0.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.Shadercross.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0",
+            "localPath": "SDL3-CS.Native.Shadercross.dll"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/SDL3_shadercross.dll": {
+            "fileVersion": "3.0.0.0",
+            "localPath": "SDL3_shadercross.dll"
+          },
+          "runtimes/win-x64/native/dxcompiler.dll": {
+            "fileVersion": "1.8.2505.32",
+            "localPath": "dxcompiler.dll"
+          },
+          "runtimes/win-x64/native/dxil.dll": {
+            "fileVersion": "1.8.2505.32",
+            "localPath": "dxil.dll"
+          },
+          "runtimes/win-x64/native/spirv-cross-c-shared.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "spirv-cross-c-shared.dll"
+          }
+        }
+      },
+      "SDL3-CS.Native.TTF/3.3.0": {
+        "runtime": {
+          "lib/net10.0/SDL3-CS.Native.TTF.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.3.0.0",
+            "localPath": "SDL3-CS.Native.TTF.dll"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/SDL3_ttf.dll": {
+            "fileVersion": "3.3.0.0",
+            "localPath": "SDL3_ttf.dll"
+          }
+        }
+      },
+      "SkiaSharp/3.119.4": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "3.119.4"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "3.119.0.0",
+            "fileVersion": "3.119.4.0",
+            "localPath": "SkiaSharp.dll"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/3.119.4": {
+        "native": {
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.dll"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.pdb"
+          }
+        }
+      },
+      "System.CommandLine/2.0.6": {
+        "runtime": {
+          "lib/net8.0/System.CommandLine.dll": {
+            "assemblyVersion": "2.0.6.0",
+            "fileVersion": "2.0.626.17701",
+            "localPath": "System.CommandLine.dll"
+          }
+        }
+      },
+      "Backend/1.0.0": {
+        "dependencies": {
+          "Common": "1.0.0",
+          "Libffmpeg": "1.0.0",
+          "Libsdl3": "1.0.0",
+          "Libsdlmixer": "1.0.0",
+          "SkiaSharp": "3.119.4"
+        },
+        "runtime": {
+          "Backend.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Common/1.0.0": {
+        "dependencies": {
+          "Libcore": "1.0.0",
+          "System.CommandLine": "2.0.6"
+        },
+        "runtime": {
+          "Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libcore/1.0.0": {
+        "runtime": {
+          "Libcore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libffmpeg/1.0.0": {
+        "dependencies": {
+          "Common": "1.0.0",
+          "FFmpeg.AutoGen": "8.0.0.1",
+          "Libsdlmixer": "1.0.0"
+        },
+        "runtime": {
+          "Libffmpeg.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libsdl3/1.0.0": {
+        "dependencies": {
+          "SDL3-CS": "3.4.2",
+          "SDL3-CS.Native": "3.4.2",
+          "SDL3-CS.Native.Image": "3.5.0",
+          "SDL3-CS.Native.Mixer": "3.2.0",
+          "SDL3-CS.Native.Shadercross": "3.0.0",
+          "SDL3-CS.Native.TTF": "3.3.0"
+        },
+        "runtime": {
+          "Libsdl3.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Libsdlmixer/1.0.0": {
+        "dependencies": {
+          "Libsdl3": "1.0.0"
+        },
+        "runtime": {
+          "Libsdlmixer.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Khameleon/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FFmpeg.AutoGen/8.0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GrkNQjYwjOI56yh3cKhOP4yGm74gBXY2qU0blBEBfQtIho9SD6KemnVvh/loouop8wGnPHOrpL/WB3htgT2jkg==",
+      "path": "ffmpeg.autogen/8.0.0.1",
+      "hashPath": "ffmpeg.autogen.8.0.0.1.nupkg.sha512"
+    },
+    "SDL3-CS/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-n6TAJACALo/JOVjItB5Sve981U6AmH3vodepQRKP8mH3RL1eHNGTxbVq/RliJFu60uyJB4/pfI+/M255cUuyGQ==",
+      "path": "sdl3-cs/3.4.2",
+      "hashPath": "sdl3-cs.3.4.2.nupkg.sha512"
+    },
+    "SDL3-CS.Native/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Auef0/QUXRNqJYK45/8DNwTNPyxaG4R1s0zjjvyU3lKRi9hj+E6ygQ0Iw9Fj9Qw1eystK6puhtSkLhkJUH/V3w==",
+      "path": "sdl3-cs.native/3.4.2",
+      "hashPath": "sdl3-cs.native.3.4.2.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Image/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ruLbeVe+SCLH2t/e5nD/G0Aiux8Z46L0pEMsI/DKRh7xnPQFSdgDzf6tUTeBncfaM7EcAypD2Z3csqY0Y4iCvQ==",
+      "path": "sdl3-cs.native.image/3.5.0",
+      "hashPath": "sdl3-cs.native.image.3.5.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Mixer/3.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ki+Qc8Sm3sPi6YuUt3Y+Jm+nKO7Dc588tVKa7KtOjpenvDWlBUlRYuFGtx/OMR2IzuTekvNsddThq16rlxMvTg==",
+      "path": "sdl3-cs.native.mixer/3.2.0",
+      "hashPath": "sdl3-cs.native.mixer.3.2.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.Shadercross/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bdyTCeTwqehQZgW+rYajDdOCuzGtsrIC0UjoPV5jTdVt2setfZbPKu0cGbk2CGZhQhIgnSbZp5nl4w+QBXdHMQ==",
+      "path": "sdl3-cs.native.shadercross/3.0.0",
+      "hashPath": "sdl3-cs.native.shadercross.3.0.0.nupkg.sha512"
+    },
+    "SDL3-CS.Native.TTF/3.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O0PobOS31FEQEmcDOxCxOr/6vImxx+q/xgOcZl6ItNzYJ0BbmdR4KhSzjDM74ucR6JmXCDXo0U3vIRSyNzdm9Q==",
+      "path": "sdl3-cs.native.ttf/3.3.0",
+      "hashPath": "sdl3-cs.native.ttf.3.3.0.nupkg.sha512"
+    },
+    "SkiaSharp/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-53NOSUZ1Us+91Sm0uCkIivh/k7jOowRErZT2sIWwPFN9mLUvdxnE6rS4sWo4255+Rd2MWUSF+j0NMZHD6Cke+Q==",
+      "path": "skiasharp/3.119.4",
+      "hashPath": "skiasharp.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XOpbx/4CReO2wYsq2s6rbvdauc6dntG4Zv499sHGTJ87bwZaFXszFkwql3+FIZMc8kUPeaj3Mx2ezIJmo8a1Kg==",
+      "path": "skiasharp.nativeassets.win32/3.119.4",
+      "hashPath": "skiasharp.nativeassets.win32.3.119.4.nupkg.sha512"
+    },
+    "System.CommandLine/2.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-10CL/VxB7N5FXP5mJD5aROrfyT7g3VIk0GH9DaSR3/QlD0q+GzRD+3+HnicYI1f391IZZ41vC5t+i62NjvEbDg==",
+      "path": "system.commandline/2.0.6",
+      "hashPath": "system.commandline.2.0.6.nupkg.sha512"
+    },
+    "Backend/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libcore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libffmpeg/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libsdl3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Libsdlmixer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

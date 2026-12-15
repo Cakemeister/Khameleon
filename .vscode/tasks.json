@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "${workspaceFolder}/Khameleon2026.sln",
+        "-c",
+        "Debug",
+        "-v",
+        "minimal"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "build konfig",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "${workspaceFolder}/src/Konfig/Konfig.csproj",
+        "-c",
+        "Debug",
+        "-v",
+        "minimal"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "clean",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "clean",
+        "${workspaceFolder}/Khameleon2026.sln",
+        "-c",
+        "Debug",
+        "-v",
+        "minimal"
+      ],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

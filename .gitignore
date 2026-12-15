@@ -1,0 +1,96 @@
+# .NET build output, at any depth
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio per-user state
+.vs/
+*.user
+*.suo
+*.lscache
+*.csproj.Backup.tmp
+
+# VS Code: the shared build and launch configuration is committed; everything else stays local
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Python and Node tooling
+__pycache__/
+*.pyc
+node_modules/
+
+# Written to the repository root by Khameleon, KHDemo, Konfig and the smoke test
+/*.log
+/*.pid
+/konfig-client.pp.xml
+/debug-captures/
+/captures/
+/smoke-results/
+/.tmp/
+
+# This machine's own settings (the emulators folder Konfig saves; see README.md, "Emulators")
+/config/local.kfg
+
+# Media you add for your own games is not committed: each media folder ships with only its readme.txt and
+# Khameleon's own artwork and demo sounds.
+/images/*
+!/images/readme.txt
+!/images/khameleon/
+!/images/showcasewheel/
+!/images/vectorimages/
+/movies/*
+!/movies/readme.txt
+/sounds/*
+!/sounds/readme.txt
+# The demo skins' sounds, synthesized by scripts/audio
+!/sounds/shapes/
+!/sounds/showcasewheel/
+!/sounds/vectorimages/
+/models/*
+!/models/readme.txt
+!/models/default/
+
+# Fonts: only Teko (SIL Open Font License) is distributed. Fonts you add for a skin stay local.
+/fonts/*
+!/fonts/Teko-wght.ttf
+!/fonts/Teko-OFL.txt
+
+# FFmpeg and SDL3_ttf: only the prebuilt libraries and their licence and source notices are committed. The source
+# download and build folders that scripts/ffmpeg and the build workflows create stay local.
+/artifacts/*
+!/artifacts/ffmpeg/
+!/artifacts/sdl3_ttf/
+/artifacts/ffmpeg/*
+!/artifacts/ffmpeg/windows-x64/
+!/artifacts/ffmpeg/linux-x64/
+!/artifacts/ffmpeg/linux-arm64/
+!/artifacts/ffmpeg/osx-arm64/
+/artifacts/ffmpeg/*/*
+!/artifacts/ffmpeg/*/install/
+/artifacts/ffmpeg/*/install/*
+!/artifacts/ffmpeg/*/install/LICENSE.LGPLv2.1.txt
+!/artifacts/ffmpeg/*/install/FFMPEG_SOURCE.txt
+!/artifacts/ffmpeg/windows-x64/install/bin/
+/artifacts/ffmpeg/windows-x64/install/bin/*.lib
+!/artifacts/ffmpeg/*/install/lib/
+/artifacts/ffmpeg/*/install/lib/*
+!/artifacts/ffmpeg/*/install/lib/*.so.*
+!/artifacts/ffmpeg/*/install/lib/*.dylib
+# The [Bb]in/ rule above would otherwise hide the committed FFmpeg DLL folder.
+!/artifacts/ffmpeg/windows-x64/install/bin/
+
+# ListGen intermediate files (regenerated from MAME on each run)
+/lists/listxml.txt
+/lists/listfull.txt
+/lists/gamelist.txt
+
+# Saved state and backup copies, at any depth
+*.sav
+*.save
+*.old
+*.bak
+*.backup
+*.orig
+*.tmp
+*~

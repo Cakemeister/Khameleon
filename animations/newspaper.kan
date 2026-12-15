@@ -1,0 +1,56 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      newspaper
+   </Name>
+   <Delay>
+      2.0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         1.5
+      </Duration>
+      <StartRelativeSizeX>
+         0.1
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         0.1
+      </EndRelativeSizeX>
+      <StartRelativeSizeY>
+         0.01
+      </StartRelativeSizeY>
+      <EndRelativeSizeY>
+         1.0
+      </EndRelativeSizeY>
+
+      <FunctionRelSizeY>
+         Cubic
+      </FunctionRelSizeY>
+      <EasingRelSizeY>
+         InOut
+      </EasingRelSizeY>
+
+   </AnimationStep>
+
+   <AnimationStep>
+      <Duration>
+         1.5
+      </Duration>
+      <StartRelativeSizeX>
+         0.1
+      </StartRelativeSizeX>
+      <EndRelativeSizeX>
+         1.0
+      </EndRelativeSizeX>
+      <FunctionRelSizeX>
+         Cubic
+      </FunctionRelSizeX>
+      <EasingRelSizeX>
+         InOut
+      </EasingRelSizeX>
+
+   </AnimationStep>
+</Animation>
+</Animations>
+</AnimationFile>

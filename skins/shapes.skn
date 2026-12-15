@@ -1,0 +1,1629 @@
+<?xml version="1.0"?>
+<Skin_Definition>
+        <Emulators>
+        <Emulator>2600.emu</Emulator>
+        <Emulator>32x.emu</Emulator>
+        <Emulator>5200.emu</Emulator>
+        <Emulator>bmame.emu</Emulator>
+        <Emulator>colecovision.emu</Emulator>
+        <Emulator>daphne.emu</Emulator>
+        <Emulator>dreamcast.emu</Emulator>
+        <Emulator>emulator.emu</Emulator>
+        <Emulator>futurepinball.emu</Emulator>
+        <Emulator>gamegear.emu</Emulator>
+        <Emulator>gba.emu</Emulator>
+        <Emulator>gbcolor.emu</Emulator>
+        <Emulator>gbmono.emu</Emulator>
+        <Emulator>genesis.emu</Emulator>
+        <Emulator>intellivision.emu</Emulator>
+        <Emulator>lynx.emu</Emulator>
+        <Emulator>mame.emu</Emulator>
+        <Emulator>mastersystem.emu</Emulator>
+        <Emulator>mplayer.emu</Emulator>
+        <Emulator>n64.emu</Emulator>
+        <Emulator>neogeo.emu</Emulator>
+        <Emulator>neogeopocket.emu</Emulator>
+        <Emulator>nes.emu</Emulator>
+        <Emulator>odyssey2.emu</Emulator>
+        <Emulator>ps.emu</Emulator>
+        <Emulator>segacd.emu</Emulator>
+        <Emulator>snes.emu</Emulator>
+        <Emulator>turbografix.emu</Emulator>
+        <Emulator>zinc.emu</Emulator>
+    </Emulators>
+    <GameCategories>
+        <GameCategory>allgames.kat</GameCategory>
+        <GameCategory>daphne.kat</GameCategory>
+        <GameCategory>demogames.kat</GameCategory>
+        <GameCategory>favorites.kat</GameCategory>
+        <GameCategory>themes.kat</GameCategory>
+        <GameCategory>zinc.kat</GameCategory>
+    </GameCategories>
+    <Version>2</Version>
+    <SoundMapFile>shapes.smp</SoundMapFile>
+    <IsNativeSkin>False</IsNativeSkin>
+    <ShaderFiles>
+        <ShaderFile>
+            shapes_spotlight.shf
+        </ShaderFile>
+        <ShaderFile>
+            shader_gallery.shf
+        </ShaderFile>
+    </ShaderFiles>
+    <ScreenList>
+        <Screen>
+            <EmulatorFile></EmulatorFile>
+            <GameCategoryFile></GameCategoryFile>
+            <Name>Main</Name>
+            <ListItemType>GameList</ListItemType>
+            <Background>
+                <Visible>True</Visible>
+                <DelayWhenScrolling>False</DelayWhenScrolling>
+                <Type>Shape</Type>
+                <Subtype>Rectangle</Subtype>
+                <Name>BACKGROUND</Name>
+                <Position x="0" y="0" z="0"/>
+                <Size x="8192" y="8192" z="0"/>
+                <BlendMode>Superimpose</BlendMode>
+                <AspectRatioConstraint>None</AspectRatioConstraint>
+                <TextureType>Color</TextureType>
+                <Color r="14" g="18" b="28"/>
+            </Background>
+            <UIObjects>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Left Spotlight Shader Region</Name>
+                    <Center x="1520" y="3705" z="80"/>
+                    <Size x="2700" y="7410" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Shader>spotlight</Shader>
+                    <Color r="255" g="255" b="255" a="1"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Right Spotlight Shader Region</Name>
+                    <Center x="6912" y="3705" z="80"/>
+                    <Size x="2700" y="7410" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Shader>spotlight</Shader>
+                    <Color r="255" g="255" b="255" a="1"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Text</Type>
+                    <Subtype>Category Name</Subtype>
+                    <Name>CATEGORYNAME</Name>
+                    <Position x="0" y="820" z="90"/>
+                    <Size x="8192" y="360" z="0"/>
+                    <BlendMode>Superimpose</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Color r="118" g="224" b="210"/>
+                    <FontName>Arial</FontName>
+                    <FontSize>250</FontSize>
+                    <Alignment>Center</Alignment>
+                    <HasShadow>False</HasShadow>
+                    <UseImage>False</UseImage>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Stage Floor</Name>
+                    <Center x="4096" y="7350" z="40"/>
+                    <Size x="8192" y="1680" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="14" g="18" b="28" a="255"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Left Spotlight</Name>
+                    <Center x="1520" y="7130" z="70"/>
+                    <Size x="2360" y="560" z="0" r="280"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="214" b="96" a="58"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Right Spotlight</Name>
+                    <Center x="6672" y="7130" z="70"/>
+                    <Size x="2360" y="560" z="0" r="280"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="98" g="220" b="224" a="56"/>
+                </Element>
+
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>RoundRect Stroke Test</Name>
+                    <Center x="1980" y="2726" z="7900"/>
+                    <Size x="640" y="569" z="0" r="80"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="linear grow shrink" time="10" delay="0" in="1" out="6"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Center List Rim</Name>
+                    <Center x="4096" y="4240" z="2620"/>
+                    <Size x="3520" y="4600" z="0" r="160"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Wireframe</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Center List Panel</Name>
+                    <Center x="4096" y="4240" z="2600"/>
+                    <Size x="3360" y="4440" z="0" r="140"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="8" g="11" b="17" a="42"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Center List Rim Top</Name>
+                    <Center x="4096" y="1940" z="2620"/>
+                    <Size x="3520" y="140" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Center List Rim Bottom</Name>
+                    <Center x="4096" y="6540" z="2620"/>
+                    <Size x="3520" y="140" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Center List Rim Left</Name>
+                    <Center x="2336" y="4240" z="2620"/>
+                    <Size x="140" y="4600" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Center List Rim Right</Name>
+                    <Center x="5856" y="4240" z="2620"/>
+                    <Size x="140" y="4600" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Center List Rim Top Left</Name>
+                    <Center x="2496" y="2100" z="2620"/>
+                    <Size x="320" y="320" z="0"/>
+                    <StartAngle>180</StartAngle>
+                    <SweepAngle>90</SweepAngle>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Center List Rim Top Right</Name>
+                    <Center x="5696" y="2100" z="2620"/>
+                    <Size x="320" y="320" z="0"/>
+                    <StartAngle>270</StartAngle>
+                    <SweepAngle>90</SweepAngle>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Center List Rim Bottom Right</Name>
+                    <Center x="5696" y="6380" z="2620"/>
+                    <Size x="320" y="320" z="0"/>
+                    <StartAngle>0</StartAngle>
+                    <SweepAngle>90</SweepAngle>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Center List Rim Bottom Left</Name>
+                    <Center x="2496" y="6380" z="2620"/>
+                    <Size x="320" y="320" z="0"/>
+                    <StartAngle>90</StartAngle>
+                    <SweepAngle>90</SweepAngle>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <TextureType>Color</TextureType>
+                    <StrokeWidth>24</StrokeWidth>
+                    <Color r="255" g="211" b="94" a="210"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Game List</Type>
+                    <Name>GAMELIST</Name>
+                    <Center x="4096" y="4240" z="3000"/>
+                    <Size x="3000" y="4020" z="0"/>
+                    <IsSelectObject>True</IsSelectObject>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>None</AspectRatioConstraint>
+                    <Color r="222" g="232" b="244"/>
+                    <FontName>Arial</FontName>
+                    <FontSize>250</FontSize>
+                    <Alignment>Center</Alignment>
+                    <TopCount>7</TopCount>
+                    <BottomCount>7</BottomCount>
+                    <TopSpacing x="0" y="270" z="0"/>
+                    <CenterSpacing x="0" y="270" z="0"/>
+                    <BottomSpacing x="0" y="270" z="0"/>
+                    <TopColor r="158" g="174" b="194"/>
+                    <CenterColor r="255" g="216" b="112"/>
+                    <BottomColor r="158" g="174" b="194"/>
+                    <CenterBold>True</CenterBold>
+                    <CenterHasShadow>True</CenterHasShadow>
+                    <CenterShadowDepth>2</CenterShadowDepth>
+                    <CenterShadowDir>4</CenterShadowDir>
+                    <WrapAround>False</WrapAround>
+                    <Animated>True</Animated>
+                </Element>
+
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Jester Body Red</Name>
+                    <Center x="1180" y="4590" z="760"/>
+                    <Size x="1080" y="2190" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="210" g="38" b="58"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Jester Body Gold</Name>
+                    <Center x="1390" y="4590" z="770"/>
+                    <Size x="620" y="1980" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="248" g="196" b="62"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Jester Head</Name>
+                    <Center x="1280" y="2990" z="900"/>
+                    <Size x="560" y="560" z="0" r="280"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Eye One</Name>
+                    <Center x="1265" y="2950" z="930"/>
+                    <Size x="68" y="68" z="0" r="34"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="54" g="168" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Eye Two</Name>
+                    <Center x="1398" y="2950" z="930"/>
+                    <Size x="68" y="68" z="0" r="34"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="54" g="168" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Left Smile</Name>
+                    <Center x="1360" y="3100" z="930"/>
+                    <Size x="190" y="120" z="0"/>
+                    <StartAngle>20</StartAngle>
+                    <SweepAngle>140</SweepAngle>
+                    <StrokeWidth>24</StrokeWidth>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Hat Red</Name>
+                    <Center x="1180" y="2480" z="930"/>
+                    <Size x="560" y="780" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="210" g="38" b="58"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Hat Gold</Name>
+                    <Center x="1375" y="2510" z="935"/>
+                    <Size x="500" y="700" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="248" g="196" b="62"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Hat Bell One</Name>
+                    <Center x="1180" y="2090" z="1320"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="224" b="106"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                        <CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Hat Bell Two</Name>
+                    <Center x="1375" y="2160" z="1320"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="224" b="106"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                        <CannedAnimation action="IDLE" type="pulse" time="1.2" delay="0.45"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Collar One</Name>
+                    <Center x="1110" y="3580" z="930"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Collar Two</Name>
+                    <Center x="1290" y="3580" z="935"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Collar Three</Name>
+                    <Center x="1470" y="3580" z="930"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.6" delay="0.1"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Left Toss Arm</Name>
+                    <Center x="1590" y="3985" z="1220"/>
+                    <Size x="820" y="170" z="170" r="85"/>
+                    <RotationCenter x="1180" y="3985" z="1220"/>
+                    <Rotation x="8" y="-18" z="15"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="216" b="92"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="shoulder pivot" start="right" time="0.82" delay="0.0" in="34"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Left Back Arm</Name>
+                    <Center x="1510" y="4265" z="720"/>
+                    <Size x="640" y="148" z="148" r="74"/>
+                    <RotationCenter x="1190" y="4265" z="720"/>
+                    <Rotation x="8" y="-18" z="25"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="216" b="92"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="shoulder pivot" start="right" time="0.82" delay="0.41" in="30"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Throw Hand</Name>
+                    <Center x="2220" y="3830" z="1260"/>
+                    <Size x="230" y="230" z="0" r="115"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hand follow" start="right" time="1.2" delay="0.0" in="1120" out="-26"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Left Back Hand</Name>
+                    <Center x="390" y="4380" z="760"/>
+                    <Size x="210" y="210" z="0" r="105"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hand follow" start="left" time="1.2" delay="0.35" in="860" out="28"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Left Leg One</Name>
+                    <Center x="1030" y="5970" z="720"/>
+                    <Size x="210" y="1040" z="110"/>
+                    <Rotation x="8" y="-18" z="8"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="210" g="38" b="58"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Left Leg Two</Name>
+                    <Center x="1440" y="5970" z="720"/>
+                    <Size x="210" y="1040" z="110"/>
+                    <Rotation x="8" y="-18" z="-8"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="248" g="196" b="62"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cylinder</Subtype>
+                    <Name>Left Shoe One</Name>
+                    <Center x="890" y="6550" z="780"/>
+                    <Size x="520" y="190" z="0" r="95"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="38" g="42" b="56"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cylinder</Subtype>
+                    <Name>Left Shoe Two</Name>
+                    <Center x="1580" y="6550" z="780"/>
+                    <Size x="520" y="190" z="0" r="95"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="38" g="42" b="56"/>
+                </Element>
+
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Jester Body Teal</Name>
+                    <Center x="7012" y="4590" z="760"/>
+                    <Size x="1080" y="2190" z="0"/>
+                    <Rotation x="0" y="180" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Mandelbrot</TextureType>
+                    <Color r="28" g="144" b="116"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Jester Body Blue</Name>
+                    <Center x="6802" y="4590" z="770"/>
+                    <Size x="620" y="1980" z="0"/>
+                    <Rotation x="0" y="180" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Gradient</TextureType>
+                    <Color r="34" g="129" b="205"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.4"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Jester Head</Name>
+                    <Center x="6912" y="2990" z="900"/>
+                    <Size x="560" y="560" z="0" r="280"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Eye One</Name>
+                    <Center x="6794" y="2950" z="930"/>
+                    <Size x="68" y="68" z="0" r="34"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="54" g="168" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Eye Two</Name>
+                    <Center x="6927" y="2950" z="930"/>
+                    <Size x="68" y="68" z="0" r="34"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="54" g="168" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Arc</Subtype>
+                    <Name>Right Smile</Name>
+                    <Center x="6832" y="3100" z="930"/>
+                    <Size x="190" y="120" z="0"/>
+                    <Rotation x="0" y="0" z="0"/>
+                    <StartAngle>20</StartAngle>
+                    <SweepAngle>140</SweepAngle>
+                    <StrokeWidth>24</StrokeWidth>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Smile Dot 1</Name>
+                    <Center x="6788" y="3116" z="7900"/>
+                    <Size x="46" y="46" z="0" r="23"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Smile Dot 2</Name>
+                    <Center x="6824" y="3142" z="7900"/>
+                    <Size x="46" y="46" z="0" r="23"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Smile Dot 3</Name>
+                    <Center x="6862" y="3152" z="7900"/>
+                    <Size x="46" y="46" z="0" r="23"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Smile Dot 4</Name>
+                    <Center x="6900" y="3142" z="7900"/>
+                    <Size x="46" y="46" z="0" r="23"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Smile Dot 5</Name>
+                    <Center x="6936" y="3116" z="7900"/>
+                    <Size x="46" y="46" z="0" r="23"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="36" b="46"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Hat Teal</Name>
+                    <Center x="7012" y="2480" z="930"/>
+                    <Size x="560" y="780" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="76" g="214" b="184" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Hat Blue</Name>
+                    <Center x="6817" y="2510" z="935"/>
+                    <Size x="500" y="700" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="82" g="176" b="255" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Hat Bell One</Name>
+                    <Center x="7012" y="2090" z="1320"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="224" b="106" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                        <CannedAnimation action="IDLE" type="pulse" time="1.1" delay="0.3"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Hat Bell Two</Name>
+                    <Center x="6817" y="2160" z="1320"/>
+                    <Size x="150" y="150" z="0" r="75"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="224" b="106" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                        <CannedAnimation action="IDLE" type="pulse" time="1.2" delay="0.6"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Collar One</Name>
+                    <Center x="7082" y="3580" z="930"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Collar Two</Name>
+                    <Center x="6902" y="3580" z="935"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Right Collar Three</Name>
+                    <Center x="6722" y="3580" z="930"/>
+                    <Size x="430" y="520" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="235" b="138" a="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hover" time="2.5" delay="0.35"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Right Toss Arm</Name>
+                    <Center x="6452" y="3985" z="1220"/>
+                    <Size x="1120" y="170" z="0" r="85"/>
+                    <RotationCenter x="7012" y="3985" z="1220"/>
+                    <Rotation x="0" y="0" z="-15"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="122" g="226" b="190"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="shoulder pivot" start="left" time="0.82" delay="0.0" in="34"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Right Back Arm</Name>
+                    <Center x="6572" y="4265" z="720"/>
+                    <Size x="860" y="148" z="0" r="74"/>
+                    <RotationCenter x="7002" y="4265" z="720"/>
+                    <Rotation x="0" y="0" z="-25"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="122" g="226" b="190"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="shoulder pivot" start="left" time="0.82" delay="0.41" in="30"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Throw Hand</Name>
+                    <Center x="5972" y="3830" z="1260"/>
+                    <Size x="230" y="230" z="0" r="115"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hand follow" start="left" time="1.2" delay="0.0" in="1120" out="26"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Back Hand</Name>
+                    <Center x="7802" y="4380" z="760"/>
+                    <Size x="210" y="210" z="0" r="105"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="246" g="205" b="170"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="hand follow" start="right" time="1.2" delay="0.35" in="860" out="-28"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Right Leg One</Name>
+                    <Center x="7152" y="5970" z="720"/>
+                    <Size x="210" y="1040" z="110"/>
+                    <Rotation x="0" y="0" z="-8"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="28" g="144" b="116"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle3D</Subtype>
+                    <Name>Right Leg Two</Name>
+                    <Center x="6752" y="5970" z="720"/>
+                    <Size x="210" y="1040" z="110"/>
+                    <Rotation x="0" y="0" z="8"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="34" g="129" b="205"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Right Shoe One</Name>
+                    <Center x="7302" y="6550" z="780"/>
+                    <Size x="520" y="190" z="0" r="95"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="38" g="42" b="56"/>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Right Shoe Two</Name>
+                    <Center x="6612" y="6550" z="780"/>
+                    <Size x="520" y="190" z="0" r="95"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="38" g="42" b="56"/>
+                </Element>
+
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cuboid</Subtype>
+                    <Name>Tossed Wire Cuboid</Name>
+                    <Center x="1972" y="4197" z="1900"/>
+                    <Size x="470" y="470" z="470"/>
+                    <Rotation x="12" y="18" z="-24"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <Color r="255" g="246" b="160"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="0.54" in="820" out="15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Tossed Gold Circle</Name>
+                    <Center x="5930" y="4275" z="1950"/>
+                    <Size x="420" y="420" z="0" r="210"/>
+                    <Rotation x="0" y="0" z="28"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="176" b="72"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="0.54" in="1120" out="-15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Tossed Wire Small Sphere</Name>
+                    <Center x="1770" y="4535" z="1960"/>
+                    <Size x="500" y="500" z="500" r="250"/>
+                    <Rotation x="16" y="-22" z="18"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <Color r="150" g="230" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="0.95" in="640" out="25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Tossed Shaded Circle</Name>
+                    <Center x="6223" y="4628" z="1970"/>
+                    <Size x="540" y="540" z="0" r="270"/>
+                    <Rotation x="0" y="0" z="-20"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="196" g="132" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="0.95" in="860" out="-25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Tossed Coral Cone</Name>
+                    <Center x="1972" y="4197" z="1980"/>
+                    <Size x="560" y="560" z="260"/>
+                    <Rotation x="10" y="-16" z="34"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="248" g="92" b="104"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="1.36" in="820" out="15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Tossed Textured Rectangle</Name>
+                    <Center x="5930" y="4275" z="2010"/>
+                    <Size x="560" y="360" z="0"/>
+                    <Rotation x="0" y="0" z="-32"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="180" g="132" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="1.36" in="1120" out="-15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Teapot</Subtype>
+                    <Name>Tossed Left Teapot</Name>
+                    <Center x="1770" y="4535" z="2050"/>
+                    <Size x="620" y="500" z="420"/>
+                    <Rotation x="8" y="-18" z="-62"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <Color r="255" g="132" b="104"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="1.77" in="640" out="25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Tossed Right RoundRect</Name>
+                    <Center x="6223" y="4628" z="2060"/>
+                    <Size x="620" y="380" z="0" r="80"/>
+                    <Rotation x="0" y="0" z="64"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="118" g="224" b="210"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="1.77" in="860" out="-25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cuboid</Subtype>
+                    <Name>Tossed Gradient Cuboid</Name>
+                    <Center x="1972" y="4197" z="2030"/>
+                    <Size x="520" y="360" z="180" r="80"/>
+                    <Rotation x="10" y="-16" z="-26"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Gradient</TextureType>
+                    <Color r="255" g="255" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="2.18" in="820" out="15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Rectangle</Subtype>
+                    <Name>Tossed Shaded Rectangle</Name>
+                    <Center x="5930" y="4275" z="2060"/>
+                    <Size x="500" y="320" z="0"/>
+                    <Rotation x="0" y="0" z="42"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="126" g="206" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="2.18" in="1120" out="-15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cuboid</Subtype>
+                    <Name>Tossed Solid Cuboid</Name>
+                    <Center x="1972" y="4197" z="2070"/>
+                    <Size x="600" y="360" z="220"/>
+                    <Rotation x="12" y="-18" z="18"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="92" g="232" b="168"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="3.00" in="820" out="15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Ellipse</Subtype>
+                    <Name>Tossed Solid Ellipse</Name>
+                    <Center x="5930" y="4275" z="2080"/>
+                    <Size x="560" y="360" z="0" r="180"/>
+                    <Rotation x="0" y="0" z="-22"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="255" g="122" b="196"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="3.00" in="1120" out="-15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Sphere</Subtype>
+                    <Name>Tossed Wire Sphere</Name>
+                    <Center x="1972" y="4197" z="2085"/>
+                    <Size x="480" y="480" z="480" r="240"/>
+                    <Rotation x="0" y="0" z="0"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <Color r="208" g="255" b="138"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="3.82" in="820" out="15"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Cylinder</Subtype>
+                    <Name>Tossed Wire Cylinder</Name>
+                    <Center x="1770" y="4535" z="2090"/>
+                    <Size x="440" y="560" z="220"/>
+                    <Rotation x="12" y="-20" z="36"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Wireframe</TextureType>
+                    <Color r="255" g="236" b="132"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="right" time="1.64" delay="3.41" in="640" out="25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Shape</Type>
+                    <Subtype>Triangle</Subtype>
+                    <Name>Tossed Solid Triangle</Name>
+                    <Center x="6223" y="4628" z="2100"/>
+                    <Size x="500" y="620" z="0"/>
+                    <Rotation x="0" y="0" z="-42"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <TextureType>Color</TextureType>
+                    <Color r="132" g="174" b="255"/>
+                    <CannedAnimations>
+                        <CannedAnimation action="IDLE" type="juggle throw" start="left" time="1.64" delay="3.41" in="860" out="-25"/>
+                    </CannedAnimations>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Random</Subtype>
+                    <Name>Left Toss Arm Stream</Name>
+                    <Center x="1972" y="4197" z="2140"/>
+                    <Size x="1320" y="1320" z="0"/>
+                    <Speed x="720" y="-2200" z="0"/>
+                    <SpeedVariance x="680" y="1700" z="0"/>
+                    <PositionVariance x="0" y="0" z="0"/>
+                    <Gravity x="0" y="1680" z="0"/>
+                    <RotSpeedVariance x="220" y="260" z="320"/>
+                    <AllowFlatRandomRotation>True</AllowFlatRandomRotation>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Random</ParticleSubtype>
+                    <ShapeTypes>
+                        <ShapeType>Sphere</ShapeType>
+                        <ShapeType>Cylinder</ShapeType>
+                        <ShapeType>Cone</ShapeType>
+                        <ShapeType>Cube</ShapeType>
+                        <ShapeType>Cuboid</ShapeType>
+                        <ShapeType>Teapot</ShapeType>
+                    </ShapeTypes>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>4.2</Lifetime>
+                    <Color r="255" g="184" b="82" a="240"/>
+                    <ColorVariance r="34" g="42" b="46" a="18"/>
+                    <SizeVariance>2.45</SizeVariance>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>14</ParticleCount>
+                    <EmissionRate>0</EmissionRate>
+                    <EmissionInterval>0.82</EmissionInterval>
+                    <EmissionDelay>0.54</EmissionDelay>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.08" resilience="0.38" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7040" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Random</Subtype>
+                    <Name>Left Back Arm Stream</Name>
+                    <Center x="1770" y="4535" z="2150"/>
+                    <Size x="1220" y="1220" z="0"/>
+                    <Speed x="540" y="-1950" z="0"/>
+                    <SpeedVariance x="760" y="1550" z="0"/>
+                    <PositionVariance x="0" y="0" z="0"/>
+                    <Gravity x="0" y="1600" z="0"/>
+                    <RotSpeedVariance x="260" y="220" z="340"/>
+                    <AllowFlatRandomRotation>True</AllowFlatRandomRotation>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Random</ParticleSubtype>
+                    <ShapeTypes>
+                        <ShapeType>Sphere</ShapeType>
+                        <ShapeType>Cylinder</ShapeType>
+                        <ShapeType>Cone</ShapeType>
+                        <ShapeType>Cube</ShapeType>
+                        <ShapeType>Cuboid</ShapeType>
+                        <ShapeType>Teapot</ShapeType>
+                    </ShapeTypes>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>4.0</Lifetime>
+                    <Color r="255" g="92" b="112" a="240"/>
+                    <ColorVariance r="28" g="32" b="26" a="18"/>
+                    <SizeVariance>2.65</SizeVariance>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>14</ParticleCount>
+                    <EmissionRate>0</EmissionRate>
+                    <EmissionInterval>0.82</EmissionInterval>
+                    <EmissionDelay>0.13</EmissionDelay>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.1" resilience="0.36" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7040" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Random</Subtype>
+                    <Name>Right Toss Arm Stream</Name>
+                    <Center x="5960" y="4050" z="2160"/>
+                    <Size x="1320" y="1320" z="0" r="130"/>
+                    <Speed x="-720" y="-2200" z="0"/>
+                    <SpeedVariance x="680" y="1700" z="0"/>
+                    <PositionVariance x="0" y="0" z="0"/>
+                    <Gravity x="0" y="1680" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="320"/>
+                    <AllowFlatRandomRotation>False</AllowFlatRandomRotation>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Random</ParticleSubtype>
+                    <ShapeTypes>
+                        <ShapeType>Circle</ShapeType>
+                        <ShapeType>Triangle</ShapeType>
+                        <ShapeType>Rectangle</ShapeType>
+                        <ShapeType>RoundRect</ShapeType>
+                        <ShapeType>Ellipse</ShapeType>
+                    </ShapeTypes>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>4.2</Lifetime>
+                    <Color r="118" g="224" b="210" a="240"/>
+                    <ColorVariance r="32" g="34" b="40" a="18"/>
+                    <SizeVariance>2.45</SizeVariance>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>14</ParticleCount>
+                    <EmissionRate>0</EmissionRate>
+                    <EmissionInterval>0.82</EmissionInterval>
+                    <EmissionDelay>0.54</EmissionDelay>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.08" resilience="0.38" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7040" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>True</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Random</Subtype>
+                    <Name>Right Back Arm Stream</Name>
+                    <Center x="6220" y="4430" z="2170"/>
+                    <Size x="1220" y="1220" z="0"/>
+                    <Speed x="-540" y="-1950" z="0"/>
+                    <SpeedVariance x="760" y="1550" z="0"/>
+                    <PositionVariance x="0" y="0" z="0"/>
+                    <Gravity x="0" y="1600" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="340"/>
+                    <AllowFlatRandomRotation>False</AllowFlatRandomRotation>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Random</ParticleSubtype>
+                    <ShapeTypes>
+                        <ShapeType>Circle</ShapeType>
+                        <ShapeType>Triangle</ShapeType>
+                        <ShapeType>Rectangle</ShapeType>
+                        <ShapeType>RoundRect</ShapeType>
+                        <ShapeType>Ellipse</ShapeType>
+                    </ShapeTypes>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>4.0</Lifetime>
+                    <Color r="132" g="174" b="255" a="240"/>
+                    <ColorVariance r="34" g="30" b="40" a="18"/>
+                    <SizeVariance>2.65</SizeVariance>
+                    <EmitSingleParticle>True</EmitSingleParticle>
+                    <ParticleCount>14</ParticleCount>
+                    <EmissionRate>0</EmissionRate>
+                    <EmissionInterval>0.82</EmissionInterval>
+                    <EmissionDelay>0.13</EmissionDelay>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.1" resilience="0.36" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7040" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Cone</Subtype>
+                    <Name>Left Juggled Triangle Particles</Name>
+                    <Center x="1972" y="4197" z="2140"/>
+                    <Size x="1500" y="1500" z="0"/>
+                    <Speed x="1720" y="-2920" z="0"/>
+                    <SpeedVariance x="560" y="980" z="0"/>
+                    <PositionVariance x="260" y="420" z="0"/>
+                    <Gravity x="0" y="1220" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="460"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Cone</ParticleSubtype>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>5.8</Lifetime>
+                    <Color r="255" g="84" b="112" a="230"/>
+                    <ColorVariance r="28" g="24" b="22" a="20"/>
+                    <SizeVariance>1.2</SizeVariance>
+                    <EmitSingleParticle>False</EmitSingleParticle>
+                    <ParticleCount>4</ParticleCount>
+                    <EmissionRate>0.72</EmissionRate>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.18" resilience="0.46" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7000" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>Circle</Subtype>
+                    <Name>Right Juggled Circle Particles</Name>
+                    <Center x="5972" y="3860" z="2160"/>
+                    <Size x="1420" y="1420" z="0"/>
+                    <Speed x="-1720" y="-2860" z="0"/>
+                    <SpeedVariance x="580" y="960" z="0"/>
+                    <PositionVariance x="260" y="420" z="0"/>
+                    <Gravity x="0" y="1200" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="420"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>Circle</ParticleSubtype>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>5.9</Lifetime>
+                    <Color r="82" g="206" b="255" a="230"/>
+                    <ColorVariance r="24" g="24" b="32" a="20"/>
+                    <SizeVariance>1.25</SizeVariance>
+                    <EmitSingleParticle>False</EmitSingleParticle>
+                    <ParticleCount>4</ParticleCount>
+                    <EmissionRate>0.7</EmissionRate>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.18" resilience="0.45" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7000" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+                <Element>
+                    <Visible>False</Visible>
+                    <DelayWhenScrolling>False</DelayWhenScrolling>
+                    <Type>Particle System</Type>
+                    <Subtype>RoundRect</Subtype>
+                    <Name>Alternating Juggled Roundrect Particles</Name>
+                    <Center x="2220" y="4160" z="2180"/>
+                    <Size x="1380" y="1380" z="0" r="120"/>
+                    <Speed x="1880" y="-3260" z="0"/>
+                    <SpeedVariance x="720" y="1180" z="0"/>
+                    <PositionVariance x="300" y="520" z="0"/>
+                    <Gravity x="0" y="1320" z="0"/>
+                    <RotSpeedVariance x="0" y="0" z="520"/>
+                    <BlendMode>SourceAlpha</BlendMode>
+                    <AspectRatioConstraint>Both</AspectRatioConstraint>
+                    <ParticleType>Shape</ParticleType>
+                    <ParticleSubtype>RoundRect</ParticleSubtype>
+                    <TextureType>Color</TextureType>
+                    <Lifetime>6.1</Lifetime>
+                    <Color r="255" g="214" b="84" a="230"/>
+                    <ColorVariance r="22" g="20" b="24" a="16"/>
+                    <SizeVariance>1.18</SizeVariance>
+                    <EmitSingleParticle>False</EmitSingleParticle>
+                    <ParticleCount>3</ParticleCount>
+                    <EmissionRate>0.62</EmissionRate>
+                    <BouncePlanes>
+                        <BouncePlane friction="0.16" resilience="0.5" cutoff="20">
+                            <PlaneDefinition>
+                                <Point x="0" y="7040" z="0"/>
+                                <Normal x="0" y="-8" z="0"/>
+                            </PlaneDefinition>
+                        </BouncePlane>
+                    </BouncePlanes>
+                </Element>
+            </UIObjects>
+        </Screen>
+    </ScreenList>
+</Skin_Definition>
+

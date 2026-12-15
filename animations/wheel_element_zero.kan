@@ -1,0 +1,115 @@
+<AnimationFile>
+<Animations>
+   <Animation>
+      <Name>
+        animate_wheel_zero
+      </Name>
+      <Delay>
+         1.0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            3.0
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            0.5
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            3.0
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            0.5
+         </EndRelativeSizeY>
+      </AnimationStep>
+      <AnimationStep>
+         <Duration>
+            0.6
+         </Duration>
+         <StartRelativeSizeX>
+            0.5
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            1.0
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            0.5
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            1.0
+         </EndRelativeSizeY>
+      </AnimationStep>
+   
+   </Animation>
+   <Animation>
+      <Name>
+         wheel_move_element_zero_to_minus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            1.0
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            0.559
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.0
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            0.813
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+   <Animation>          
+      <Name>
+         wheel_move_element_zero_to_plus_one
+      </Name>
+      <Delay>
+         0
+      </Delay>
+      <AnimationStep>
+         <Duration>
+            1.2
+         </Duration>
+         <StartRelativeSizeX>
+            1.0
+         </StartRelativeSizeX>
+         <EndRelativeSizeX>
+            0.559
+         </EndRelativeSizeX>
+         <StartRelativeSizeY>
+            1.0
+         </StartRelativeSizeY>
+         <EndRelativeSizeY>
+            0.813
+         </EndRelativeSizeY>
+         <StartRelativeAngleZ>
+            0
+         </StartRelativeAngleZ>
+         <EndRelativeAngleZ>
+            -10
+         </EndRelativeAngleZ>
+
+      </AnimationStep>
+   
+   </Animation>
+
+</Animations>
+</AnimationFile>

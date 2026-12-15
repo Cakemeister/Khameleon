@@ -1,0 +1,16 @@
+Showcase wheel skin sound notes
+
+- showdownbeep.wav, wheelspin.wav, applause.wav: original sounds synthesized locally from oscillators and noise by
+  scripts/audio/make_showcasewheel_sounds.py (run it again to regenerate them); no recorded or third-party audio.
+  The clack's character (low thock near 300 Hz, ring near 900 Hz, 3-12 kHz snap with a ~20 ms tail) was chosen
+  after measuring averaged peg hits in a public video of a prize wheel; only those measurements were used, no audio
+  from the video is in these files.
+  The beep's recipe (~484 Hz buzzer tone, odd harmonics with a strong 5th, ~10 ms rise, hold to ~170 ms, ~110 ms fade)
+  was measured from a reference recording; no audio from that recording is in these files.
+- showdownbeep.wav (next/previous game): the wheel's electronic beep.
+- wheelspin.wav (page up/down): a quick spin, a ratchet of wooden peg clacks that slows down.
+- applause.wav (select, i.e. launching a game; the launch waits for it): a studio audience applauding, about 3 s, with
+  two whistles.
+- The script also writes three sounds that showcasewheel.smp does not play: wheelclack.wav (one peg clack, the
+  building block of wheelspin.wav's ratchet), winnerbell.wav (a winner's bell into studio applause) and
+  audiencegasp.wav (the audience gasping in surprise, sharp intakes of breath with a few voiced "oh!"s, about 1.75 s).

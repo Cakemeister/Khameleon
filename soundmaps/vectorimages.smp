@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<SoundMap>
+    <PlayListFileName>sounds\vectorimages\musiclist.txt</PlayListFileName>
+    <PlayBackgroundMusic>True</PlayBackgroundMusic>
+    <RandomizeMusic>False</RandomizeMusic>
+    <SoundMapEvents>
+        <Entry>
+            <EventCode>NEXT_GAME</EventCode>
+            <SoundFiles>
+                <SoundFile>sounds\vectorimages\bubbleblip.wav</SoundFile>
+            </SoundFiles>
+        </Entry>
+        <Entry>
+            <EventCode>PREV_GAME</EventCode>
+            <SoundFiles>
+                <SoundFile>sounds\vectorimages\bubbleblip.wav</SoundFile>
+            </SoundFiles>
+        </Entry>
+    </SoundMapEvents>
+</SoundMap>

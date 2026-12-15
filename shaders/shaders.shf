@@ -1,0 +1,188 @@
+<Shaders>
+	<Shader name="simpleshader" vertex_program="hlsl/simpleshader.vert" fragment_program="hlsl/simpleshader.frag">
+        <Shader name="CH06-brick" vertex_program="CH06-brick.vert" fragment_program="CH06-brick.frag">
+           <ShaderVariables>
+              <ShaderVariable name="BrickColor" type="vec3" default="1.0 0.3 0.2"/>
+              <ShaderVariable name="MortarColor" type="vec3" default="0.85 0.86 0.84"/>
+              <ShaderVariable name="BrickSize" type="vec2" default="400 200" scaled="true"/>
+              <ShaderVariable name="BrickPct" type="vec2" default="0.90 0.85"/>
+              <ShaderVariable name="LightPosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+           </ShaderVariables>
+        </Shader>
+
+        <Shader name="CH11-lattice" vertex_program="CH11-lattice.vert" fragment_program="CH11-lattice.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightColor" type="vec3" default="0.9 0.8 0.7"/>
+              <ShaderVariable name="Specular" type="vec3" default="0.2 0.2 0.2"/>
+              <ShaderVariable name="Ambient" type="vec3" default="0.2 0.2 0.2"/>
+              <ShaderVariable name="LightPosition" type="vec3" default="8192.0 8192.0 8192.0" scaled="true"/>
+              <ShaderVariable name="EyePosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="Kd" type="float" default="0.8"/>
+              <ShaderVariable name="SurfaceColor" type="vec3" default="0.9 0.7 0.25"/>
+              <ShaderVariable name="Scale" type="vec2" default="10.0 10.0"/>
+              <ShaderVariable name="Threshold" type="vec2" default="0.13 0.13"/>
+           </ShaderVariables>
+        </Shader>
+
+        <Shader name="wobble" vertex_program="wobble.vert" fragment_program="wobble.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPosition" type="vec3" default="8192.0 8192.0 8192.0" scaled="true"/>
+              <ShaderVariable name="Amplitude" type="vec2" default="50.0 50.0" scaled="true"/>
+              <ShaderVariable name="Frequency" type="vec2" default="4.0 4.0"/>
+              <ShaderVariable name="StartRad" type="float" period="60.0" default="0 6.283185"/>
+           </ShaderVariables>
+           <xShaderTextures>
+              <ShaderTexture name="WobbleTex" filename="images/textures/3Dlabs.png" unit="0"/>
+           </xShaderTextures>
+        </Shader>
+
+        <Shader name="warp" vertex_program="warp.vert" fragment_program="warp.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPosition" type="vec3" default="8192.0 8192.0 8192.0" scaled="true"/>
+              <ShaderVariable name="Amplitude" type="vec2" default="0.2 0.2" scaled="true"/>
+              <ShaderVariable name="Freq" type="vec2" default="4.0 4.0"/>
+              <ShaderVariable name="StartRad" type="float" period="5.0" default="0 6.283"/>
+           </ShaderVariables>
+        </Shader>
+
+
+        <Shader name="bumpmap" vertex_program="bumpmap.vert" fragment_program="bumpmap.frag">
+           <ShaderVariables>
+              <ShaderVariable name="BaseColor" type="vec3" default="0.8 0.7 0.3"/>
+              <ShaderVariable name="SpecularFactor" type="float" default="0.7"/>
+              <ShaderVariable name="DiffuseFactor" type="float" default="0.7"/>
+              <ShaderVariable name="LightPosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="NormalMap" filename="images/textures/3DlabsNormal.png" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+        <Shader name="cloud2" vertex_program="Cloud2.vert" fragment_program="Cloud2.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPos" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="Scale" type="float" default="60.0"/>
+              <ShaderVariable name="SkyColor" type="vec3" default="0.0 0.0 0.8"/>
+              <ShaderVariable name="CloudColor" type="vec3" default="0.8 0.8 0.8"/>
+              <ShaderVariable name="Offset" type="vec3" default="0.0 0.0 0.0"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="Noise" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+        <Shader name="fire" vertex_program="Fire.vert" fragment_program="Fire.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="NoiseScale" type="float" default="1.2"/>
+              <ShaderVariable name="Scale" type="float" default="0.4"/>
+              <ShaderVariable name="Color1" type="vec3" default="0.0 0.0 0.8"/>
+              <ShaderVariable name="Color2" type="vec3" default="0.8 0.8 0.8"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="Noise" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+        <Shader name="wood1" vertex_program="Wood1.vert" fragment_program="Wood1.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="GrainSizeRecip" type="float" default="1.0"/>
+              <ShaderVariable name="Scale" type="float" scaled="true" default="0.1"/>
+              <ShaderVariable name="DarkColor" type="vec3" default="0.6 0.3 0.1"/>
+              <ShaderVariable name="spread" type="vec3" default="0.15 0.075 0.0"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="Noise" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+        <Shader name="wood2" vertex_program="Wood2.vert" fragment_program="Wood2.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPos" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="LightWoodColor" type="vec3" default="0.6 0.3 0.1"/>
+              <ShaderVariable name="DarkWoodColor" type="vec3" default="0.4 0.2 0.07"/>
+              <ShaderVariable name="Scale" scaled="true" type="float" default="0.04"/>
+              <zShaderVariable name="Scale" type="float" default="0.04"/>
+              <ShaderVariable name="NoiseScale" type="vec3" default="0.5 0.1 0.1"/>
+              <ShaderVariable name="Noisiness" type="float" default="3.0"/>
+              <ShaderVariable name="GrainThreshold" type="float" default="0.5"/>
+              <ShaderVariable name="LightGrains" type="float" default="1.0"/>
+              <ShaderVariable name="GrainScale" type="float" default="27.0"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="Noise" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+
+        <Shader name="swizzle" vertex_program="swizzle.vert" fragment_program="swizzle.frag"/>
+        <Shader name="lambert" vertex_program="lambert.vert" fragment_program="lambert.frag"/>
+        <Shader name="toon" vertex_program="toon.vert" fragment_program="toon.frag"/>
+        <Shader name="timedep" vertex_program="timedep.vert" fragment_program="timedep.frag"/>
+        <Shader name="bloom" vertex_program="bloom.vert" fragment_program="bloom.frag"/>
+        <Shader name="diffuse" vertex_program="diffuse.vert" fragment_program="diffuse.frag"/>
+        <Shader name="wood" vertex_program="wood.vert" fragment_program="wood.frag"/>
+        <Shader name="clouds" vertex_program="clouds.vert" fragment_program="clouds.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPos" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <xShaderVariable name="Scale" type="float" default="0.3"/>
+              <ShaderVariable name="Scale" type="float" default="0.004"/>
+              <ShaderVariable name="SkyColor" type="vec3" default="0.0 0.0 0.8"/>
+              <ShaderVariable name="CloudColor" type="vec3" default="0.8 0.8 0.8"/>
+              <ShaderVariable name="Offset" type="float" default="-1.0 0.0" period="20.0"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="Noise" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+
+        </Shader>
+        <Shader name="mandelbrot" vertex_program="Mandel.vert" fragment_program="Mandel.frag">
+           <ShaderVariables>
+              <ShaderVariable name="LightPosition" type="vec3" default="0.0 0.0 8192.0" scaled="true"/>
+              <ShaderVariable name="DiffuseContribution" type="float" default="0.8" scaled="false"/>
+              <ShaderVariable name="SpecularContribution" type="float" default="0.2" scaled="false"/>
+              <ShaderVariable name="Shininess" type="float" default="16.0" scaled="false"/>
+              <ShaderVariable name="MaxIterations" type="float" default="50.0"/>
+              <ShaderVariable name="Xcenter" type="float" default="0.5" scaled="false"/>
+              <ShaderVariable name="Ycenter" type="float" default="1.1" scaled="false"/>
+              <ShaderVariable name="Zoom" type="float" default="3.0 0.3" period="3.0" scaled="false"/>
+              <ShaderVariable name="InnerColor" type="vec3" default="0.0 0.0 0.0" scaled="false"/>
+              <ShaderVariable name="OuterColor1" type="vec3" default="0.5 0.0 1.5" scaled="false"/>
+              <ShaderVariable name="OuterColor2" type="vec3" default="0.0 1.5 0.0" scaled="false"/>
+           </ShaderVariables>
+        </Shader>
+        <Shader name="blur" vertex_program="blur.vert" fragment_program="blur.frag">
+           <ShaderVariables>
+              <ShaderVariable name="width" type="float" default="256.0"/>
+              <ShaderVariable name="height" type="float" default="256.0"/>
+           </ShaderVariables>
+        </Shader>
+        <Shader name="blur_horiz" vertex_program="blur.vert" fragment_program="blur_horiz.frag">
+        </Shader>
+        <Shader name="blur_vert" vertex_program="blur.vert" fragment_program="blur_vert.frag">
+        </Shader>
+
+        <Shader name="sky" vertex_program="sky.vert" fragment_program="sky.frag">
+           <ShaderTextures>
+              <ShaderTexture name="s_texture_0" filename=""/>
+              <ShaderTexture name="s_texture_1" filename=""/>
+           </ShaderTextures>
+        </Shader>
+        <Shader name="inferno" vertex_program="Inferno.vert" fragment_program="Inferno.frag">
+           <ShaderVariables>
+              <ShaderVariable name="Scale" type="float" scaled="true" default="0.030"/>
+              <xShaderVariable name="Scale" type="float" default="0.02"/>
+              <xShaderVariable note="suitable for whole screen" name="Scale" type="float" default="0.002"/>
+              <ShaderVariable name="Extent" type="float" default="0.6"/>
+              <ShaderVariable name="FireColor1" type="vec3" default="0.8 0.7 0.0"/>
+              <ShaderVariable name="FireColor2" type="vec3" default="0.6 0.1 0.0"/>
+              <ShaderVariable name="Offset" type="float" default="-1.0 0.0" period="1.0"/>
+           </ShaderVariables>
+           <ShaderTextures>
+              <ShaderTexture name="sampler3d" type="noise" dimensions="3" unit="0"/>
+           </ShaderTextures>
+        </Shader>
+
+       
+</Shaders>

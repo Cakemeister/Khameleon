@@ -1,0 +1,36 @@
+<AnimationFile>
+<Animations>
+<Animation>
+   <Name>
+      dk_launch
+   </Name>
+   <Delay>
+      0
+   </Delay>
+   <AnimationStep>
+      <Duration>
+         0.5
+      </Duration>
+      <StartRelativeFontSize>
+         0.25
+      </StartRelativeFontSize>
+      <EndRelativeFontSize>
+         1.5
+      </EndRelativeFontSize>
+   </AnimationStep>
+
+   <AnimationStep>
+      <Duration>
+         0.25
+      </Duration>
+      <StartRelativeFontSize>
+         1.5
+      </StartRelativeFontSize>
+      <EndRelativeFontSize>
+         1.0
+      </EndRelativeFontSize>
+   </AnimationStep>
+
+</Animation>
+</Animations>
+</AnimationFile>

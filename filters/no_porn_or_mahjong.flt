@@ -1,0 +1,7 @@
+select * from gamedata
+   where
+      is_bios='0'
+      and catver_category not like '%Mature%'
+      and full_desc not like '%Quiz%'
+      and catver_category not like '%Mahjong%'
+;

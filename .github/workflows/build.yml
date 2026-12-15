@@ -1,0 +1,81 @@
+# Builds Khameleon on Windows, Linux and macOS and runs the smoke test (scripts/ci/smoke_test.py) on each.
+# This repository is published from the project's working repository, where this file is
+# scripts/staging/build.yml; a change made only here is replaced by the next publish.
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      # CI machines have no sound device.
+      SDL_AUDIO_DRIVER: dummy
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+
+      - name: Build
+        # KhameleonPublishToRoot=false: CI runs the programs from bin/, so the committed binaries are not refreshed.
+        run: dotnet build Khameleon2026.sln --configuration Release -p:KhameleonPublishToRoot=false
+
+      # Smoke test: run Khameleon on a few skins and check it starts, draws real frames and shuts down cleanly
+      # (scripts/ci/smoke_test.py). Each skin's log and last frame are uploaded as the smoke-results artifact.
+
+      # Linux: a virtual X display, and Mesa's software Vulkan driver (lavapipe) for the SDL3 GPU renderer.
+      - name: Install virtual display and software Vulkan
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb xauth mesa-vulkan-drivers libvulkan1 vulkan-tools gdb
+          vulkaninfo --summary || true
+
+      - name: Smoke test (Linux)
+        if: runner.os == 'Linux'
+        env:
+          SDL_VIDEO_DRIVER: x11
+        run: xvfb-run -a -s "-screen 0 1920x1080x24" python3 scripts/ci/smoke_test.py --configuration Release
+
+      # Only when the Linux smoke test fails: a native backtrace and a run without frame capture, since a crash
+      # from a signal leaves nothing in Khameleon's own log.
+      - name: Crash report (Linux)
+        if: failure() && runner.os == 'Linux'
+        env:
+          SDL_VIDEO_DRIVER: x11
+        run: xvfb-run -a -s "-screen 0 1920x1080x24" bash scripts/ci/linux_crash_report.sh shapes.skn
+
+      # Windows: KHAMELEON_SPIRV_CACHE_ONLY makes Windows read shaders from the committed SPIR-V cache only, the
+      # way Linux and macOS must, so a shader missing from the cache fails here.
+      - name: Smoke test (Windows, SPIR-V cache only)
+        if: runner.os == 'Windows'
+        env:
+          KHAMELEON_SPIRV_CACHE_ONLY: "1"
+        run: python scripts/ci/smoke_test.py --configuration Release
+
+      # macOS: GitHub's macOS virtual machines provide a Metal device, so the SDL3 GPU renderer runs as on a Mac.
+      - name: Smoke test (macOS)
+        if: runner.os == 'macOS'
+        run: python3 scripts/ci/smoke_test.py --configuration Release
+
+      - name: Upload smoke test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-results-${{ runner.os }}
+          path: smoke-results
+          if-no-files-found: ignore
